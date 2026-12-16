@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#dc2626">
+<title>분노 조절 테스트 · 내 분노 온도는 몇 도? — 분노 유형·분노 버튼·계산 과정 공개 (무료)</title>
+<meta name="description" content="24문항으로 내 분노 온도(0~100℃)를 계산합니다. 화가 쉽게 붙는 「불씨」, 밖으로 드러내는 「터뜨림」, 속으로 쌓는 「삼킴」, 가라앉히는 「다스림」 네 갈래를 재고, 바로 터지는 화산형·꾹 참는 압력밥솥형·참다 터지는 시한폭탄형·잔잔한 호수형 네 가지 분노 표출 유형으로 나눕니다. 무시·손해·기다림·간섭 중 나를 가장 화나게 하는 분노 버튼과 유형별 화 다스리는 법, 친구와 온도 견주기, 결과 그림 저장. 답은 서버로 보내지 않고 회원가입 없이 무료.">
+<meta property="og:title" content="분노 조절 테스트 — 내 분노 온도는 몇 도일까?">
+<meta property="og:description" content="24문항, 3분. 분노 온도와 네 가지 표출 유형, 나를 화나게 하는 분노 버튼까지. 친구와 온도 견주기도.">
+<meta property="og:type" content="website">
+<!-- 링크 미리보기 그림: 스크래퍼는 절대 주소만 읽으므로 배포 주소로 적는다. 그림은 make_thumbnail.py 가 만든 og-image.png(1200×630) -->
+<meta property="og:image" content="https://hwj-hub.github.io/anger_test/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="분노 조절 테스트 — 온도계에 표시된 분노 온도와 화산·압력밥솥·시한폭탄·호수 네 가지 분노 유형">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  color-scheme:light dark;
+  --bg:#fbf5f3; --card:#fff; --card2:#fffaf8; --fg:#1f1d2b; --muted:#5d5a6e; --line:#f0e2de;
+  --accent:#dc2626; --accent2:#f59e0b; --afg:#fff;
+  --tp0:#0284c7; --tp1:#0891b2; --tp2:#ca8a04; --tp3:#ea580c; --tp4:#dc2626; --tp5:#9f1239;
+  --lv0:#16a34a; --lv1:#ca8a04; --lv2:#ea580c; --lv3:#dc2626;
+  --ok:#0f766e; --okbg:#e6f3f1; --warn:#b45309; --warnbg:#fef4e6; --danger:#c81e1e; --dangerbg:#fdecec;
+  --info:#475569; --infobg:#eef1f6;
+  --shadow:0 1px 2px rgba(36,24,16,.05),0 8px 24px -14px rgba(36,24,16,.32);
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+ :root{
+  --bg:#111018; --card:#1b1a24; --card2:#17161f; --fg:#efedf7; --muted:#b4b0c6; --line:#322f42;
+  --accent:#f87171; --accent2:#fbbf24; --afg:#3b0707;
+  --tp0:#38bdf8; --tp1:#22d3ee; --tp2:#facc15; --tp3:#fb923c; --tp4:#f87171; --tp5:#fb7185;
+  --lv0:#4ade80; --lv1:#facc15; --lv2:#fb923c; --lv3:#f87171;
+  --ok:#34d399; --okbg:#0f2a22; --warn:#fbbf24; --warnbg:#2a2110; --danger:#f87171; --dangerbg:#2c1414;
+  --info:#c3ccd8; --infobg:#1f242e;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -16px rgba(0,0,0,.8);
+ }
+}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",Roboto,sans-serif;
+  -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px calc(70px + env(safe-area-inset-bottom))}
+.hide{display:none !important}
+.nw{white-space:nowrap}
+
+/* ══ 광고 슬롯 ══ 자리만 비워 두고 화면 폭에 맞는 크기를 AD 가 채운다.
+   크기를 미리 잡아 두어 광고가 늦게 떠도 화면이 밀리지 않는다(애드핏: 광고 공간은 고정되어야 함) */
+.ad-slot{display:flex;align-items:center;justify-content:center;margin:10px auto;max-width:100%}
+.ad-top{width:320px;height:50px;max-width:100%}
+.ad-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);
+  border-radius:8px;background:var(--card2);color:var(--muted);font-size:11px;letter-spacing:.08em;font-weight:600}
+/* ── 인앱 브라우저 안내 띠 ── 앱 안 WebView 는 파일을 내려받지 못한다 */
+.iabar{display:none;align-items:center;gap:10px;margin:10px 0 0;padding:11px 12px;border-radius:12px;
+  background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 34%,transparent);line-height:1.5}
+body.inapp .iabar{display:flex}
+.iabar .ia-t{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--fg)}
+.iabar .ia-t small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.iabar .ia-go{flex:0 0 auto;font:inherit;font-size:12.5px;font-weight:800;color:#fff;border:0;border-radius:999px;
+  padding:9px 14px;min-height:38px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+@media (prefers-color-scheme:dark){.iabar .ia-go{color:var(--afg)}}
+/* 닫기는 휴대폰에서 누르기 쉽게 36px(터치 대상 최소) */
+.iabar .ia-x{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;
+  color:var(--muted);font:inherit;font-size:12px;line-height:1;cursor:pointer}
+/* ── 앱 안에서 열었을 때 막는 창 ── 토스트(z-index 99)보다는 아래에 둔다 */
+.iamodal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:18px;
+  background:rgba(8,14,20,.72);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+body.ia-lock{overflow:hidden}
+body.ia-lock .iamodal{display:flex}
+body.ia-lock .wrap{pointer-events:none}
+.iasheet{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  width:100%;max-width:420px;max-height:92vh;overflow:auto;padding:22px 18px 16px;text-align:center}
+.iasheet .iaic{font-size:34px;line-height:1;margin-bottom:10px}
+.iasheet h2{font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin:0 0 10px;line-height:1.45}
+.iap{font-size:13.5px;font-weight:600;color:var(--muted);line-height:1.7;margin:0 0 14px}
+.iap b{color:var(--fg);font-weight:800}
+.iasteps{text-align:left;margin:0 0 16px;padding:12px 14px 12px 32px;border-radius:12px;background:var(--card2);
+  font-size:13px;font-weight:600;color:var(--muted);line-height:1.7}
+.iasteps li+li{margin-top:5px}
+.iasteps b{color:var(--fg);font-weight:800}
+.iabtn{display:block;width:100%;font:inherit;font-size:15px;font-weight:800;color:#fff;border:0;border-radius:12px;
+  padding:14px;min-height:52px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.iabtn{color:var(--afg)}}
+.iafine{margin:12px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.6}
+.iafine button{font:inherit;font-size:12px;font-weight:700;color:var(--muted);background:none;border:0;padding:6px 8px;
+  text-decoration:underline;cursor:pointer;min-height:36px}
+.dwarn{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--warnbg);font-size:12.5px;font-weight:700;line-height:1.6}
+/* 문장 속 단추라 줄 높이는 그대로 두고(음수 여백) 누르는 면만 넓힌다 */
+.dwarn button{font:inherit;font-size:12.5px;font-weight:800;color:var(--accent);background:none;border:0;padding:9px 2px;margin:-9px 0;
+  text-decoration:underline;cursor:pointer}
+.ad-lab{display:block;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--muted);opacity:.7;margin:12px 0 -4px}
+body.no-ad .ad-slot,.ad-none{display:none !important}
+/* PC 옆 칸 맨 위 320×50 (좁은 화면에서는 숨긴다) */
+@media (max-width:979px){#ad-side{display:none}}
+@media (min-width:980px){#ad-side{margin:14px auto 0}}
+
+/* ── 하단 오버형 ── 콘텐츠를 가리지 않도록 본문 아래 여백을 같이 늘린다(애드핏: 콘텐츠를 덮는 배치 금지).
+   문항에 답하는 중·결과 카드를 보는 중에는 띄우지 않는다 — 핵심 행동 중 광고 노출 금지 조항 */
+#anchor{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:center;
+  background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 22px -14px rgba(0,0,0,.55);
+  padding:8px 4px calc(8px + env(safe-area-inset-bottom));transform:translateY(120%);
+  /* 내려가 있어도 「광고」 라벨(top:-11px)과 닫기(top:-38px)는 바 위쪽에 붙어 있어 화면에 걸쳐 보인다 → 통째로 감춘다.
+     미끄러져 내려간 뒤(.22s) 감추고, 올라올 때는 바로 보이게 한다.
+     ins 는 바가 올라온 뒤에 preload 로 만들므로 애드핏 보임 검사와는 무관하다 */
+  visibility:hidden;pointer-events:none;transition:transform .22s,visibility 0s linear .22s}
+#anchor.on{transform:none;visibility:visible;pointer-events:auto;transition:transform .22s,visibility 0s}
+#anchor .ad-slot{margin:0}
+#anchor .amk{position:absolute;left:10px;top:-11px;font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--muted);
+  background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px;line-height:15px}
+/* 닫기는 광고 영역 밖에 둔다 — 광고 안에 닫기 버튼을 넣는 것은 금지(오클릭 방지) */
+#anchor .axl{position:absolute;right:6px;top:-38px;width:36px;height:36px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:13px;line-height:1;box-shadow:var(--shadow)}
+#anchor .axl::before{content:'';position:absolute;inset:-6px}
+body.anch .wrap{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+body.anch #toast{bottom:calc(118px + env(safe-area-inset-bottom))}
+@media (min-width:980px){#anchor{display:none}}
+
+/* ── 저장 완료 카드 ── 화면을 덮지 않고 본문 흐름 안에 펼친다(애드핏: 콘텐츠를 덮거나 가리는 영역에 광고 배치 금지) */
+#doneCard{border-color:color-mix(in srgb,var(--ok) 40%,var(--line))}
+#doneCard .ad-lab{margin-top:16px}
+.dmsg{margin:0 0 10px;font-size:14px;font-weight:700;line-height:1.6}
+.dsteps{margin:0;padding:0 0 0 20px;font-size:13px;font-weight:600;line-height:1.75;color:var(--muted)}
+.dsteps b{color:var(--fg);font-weight:800}
+
+
+/* ══════════ 머리 ══════════ */
+header{text-align:center;padding:16px 0 2px}
+.logo{display:inline-flex;align-items:center;gap:10px;margin:0;font-size:23px;font-weight:800;letter-spacing:-.02em}
+.logo .ico{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+.tag{margin:6px 0 0;font-size:13.5px;font-weight:600;color:var(--muted)}
+.tag b{color:var(--fg)}
+
+/* ══════════ 틀 ══════════ */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:6px}
+@media (min-width:980px){.grid{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+  .side{position:sticky;top:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;margin:0 0 14px}
+@media (min-width:600px){.card{padding:22px 22px}}
+.card h2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.card h3{font-size:15px;font-weight:800;margin:18px 0 8px}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+
+/* ══════════ 단추 ══════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14.5px;font-weight:800;
+  min-height:46px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.btn:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.btn.pri{border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.btn.pri{color:var(--afg)}}
+.btn.big1{width:100%;min-height:54px;font-size:16.5px}
+.btn:focus-visible,.opt:focus-visible,.mini:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:2px}
+.mini{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+  padding:6px 12px;min-height:36px;cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.actions .btn{flex:1 1 150px}
+
+/* ══════════ 시작 카드 ══════════ */
+.lead{margin:0 0 14px;font-size:14px;font-weight:600;line-height:1.7;color:var(--muted)}
+.lead b{color:var(--fg)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;padding:0;list-style:none;font-size:12.5px;font-weight:700;color:var(--muted)}
+.facts li::before{content:'✓ ';color:var(--ok)}
+.last{margin:14px 0 0;padding:11px 13px;border-radius:12px;background:var(--infobg);font-size:13px;font-weight:700;line-height:1.6}
+.last button{font:inherit;font-size:13px;font-weight:800;color:var(--accent);background:none;border:0;padding:8px 2px;margin:-8px 0;text-decoration:underline;cursor:pointer}
+
+/* ══════════ 문항 카드 ══════════ */
+.qtop{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.qbar{flex:1 1 auto;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.qbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .25s}
+.qnum{flex:0 0 auto;font-size:13px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.qarea{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:99px;margin:0 0 8px;
+  background:var(--card2);border:1px solid var(--line);color:var(--muted)}
+.qhint{margin:0 0 6px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.qtext{margin:0 0 16px;min-height:3.2em;font-size:19px;font-weight:800;line-height:1.55;letter-spacing:-.02em}
+@media (min-width:600px){.qtext{font-size:20.5px}}
+.qrow{display:flex;align-items:center;gap:14px;margin:4px 0 16px}
+.qrow .qtext{margin:0;flex:1;min-width:0;display:flex;align-items:center}
+.qill{position:relative;flex:0 0 auto;width:76px;height:76px;border-radius:22px;display:grid;place-items:center;
+  font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif;animation:qpop .35s ease-out}
+.qill .m{font-size:42px;line-height:1}
+.qill .b{position:absolute;right:-6px;bottom:-6px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:18px;line-height:1;background:var(--card);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+@keyframes qpop{from{transform:scale(.82);opacity:.2}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.qill{animation:none}}
+@media (max-width:380px){.qill{width:64px;height:64px;border-radius:18px}.qill .m{font-size:36px}}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;font-size:15.5px;font-weight:800;
+  min-height:52px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.opt .dot{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.opt .em{flex:0 0 auto;font-size:24px;line-height:1;width:28px;text-align:center;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.opt .pips{margin-left:auto;display:flex;gap:3px;flex:0 0 auto}
+.opt .pips i{width:7px;height:16px;border-radius:3px;background:var(--line)}
+.opt .k{margin-left:8px;font-size:11px;font-weight:700;color:var(--muted);opacity:.75}
+@media (hover:none){.opt .k{display:none}}
+.opt:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.opt.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+.opt.on .dot{border-color:var(--accent);background:var(--accent)}
+.opt.on .dot::after{content:'';width:8px;height:8px;border-radius:50%;background:#fff}
+.qnav{display:flex;justify-content:space-between;gap:8px;margin-top:14px}
+
+/* ══════════ 결과 카드 ══════════ */
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.lvl{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:14px 0 4px}
+.lvl .badge{font-size:14px;font-weight:900;padding:5px 12px;border-radius:99px;color:#fff;background:var(--lvc,var(--lv0))}
+@media (prefers-color-scheme:dark){.lvl .badge{color:#1a1208}}
+.lvl .sc{font-size:15px;font-weight:800}
+.lvl .sc b{font-size:22px;font-variant-numeric:tabular-nums}
+.lsum{margin:6px 0 0;font-size:14.5px;font-weight:600;line-height:1.7}
+.type{display:flex;gap:12px;align-items:flex-start;margin:16px 0 0;padding:14px;border-radius:14px;background:var(--card2);border:1px solid var(--line)}
+.type{align-items:center}
+.type .te{flex:0 0 auto;width:96px;height:96px;border-radius:22px;background:radial-gradient(circle at 50% 40%,#fff7ed,#fee2e2);display:grid;place-items:center}
+@media (prefers-color-scheme:dark){.type .te{background:radial-gradient(circle at 50% 40%,#4a1d14,#2c100c)}}
+.type .te svg{width:88px;height:88px;display:block}
+.type .te svg{animation:tbob 2.6s ease-in-out infinite}
+@keyframes tbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.type .te svg{animation:none}}
+.type h3{margin:0 0 4px;font-size:17px}
+.type p{margin:0;font-size:13.5px;font-weight:600;line-height:1.7;color:var(--muted)}
+.bars{display:grid;gap:12px;margin:6px 0 0}
+.bar .bt{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13.5px;font-weight:800}
+.bar .bt span{font-size:12px;font-weight:700;color:var(--muted)}
+.bar .bt b{font-variant-numeric:tabular-nums}
+.bar .tr{position:relative;height:12px;border-radius:99px;background:var(--line);margin-top:5px;overflow:hidden}
+.bar .tr i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background:var(--bc,var(--lv0));transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bar .tr::after{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:var(--card);opacity:.9}
+.bnote{margin:8px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.6}
+.tips{margin:6px 0 0;padding:0;list-style:none;counter-reset:t}
+.tips li{position:relative;padding:10px 0 10px 34px;border-bottom:1px dashed var(--line);font-size:14px;font-weight:600;line-height:1.65}
+.tips li:last-child{border-bottom:0}
+.tips li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;
+  display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+@media (prefers-color-scheme:dark){.tips li::before{color:var(--afg)}}
+.tips a{color:var(--accent);font-weight:800}
+.help{margin:16px 0 0;padding:13px 14px;border-radius:14px;background:var(--dangerbg);border:1px solid color-mix(in srgb,var(--danger) 30%,transparent);
+  font-size:13.5px;font-weight:600;line-height:1.7}
+.help.soft{background:var(--warnbg);border-color:color-mix(in srgb,var(--warn) 30%,transparent)}
+.help b{font-weight:900}
+.help ul{margin:6px 0 0;padding:0 0 0 18px}
+.help a{color:inherit;font-weight:900}
+.cmp{margin:14px 0 0;padding:11px 13px;border-radius:12px;background:var(--infobg);font-size:13.5px;font-weight:700;line-height:1.6}
+.cmp .up{color:var(--danger)} .cmp .dn{color:var(--ok)}
+.disc{margin:14px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.65}
+
+/* ══════════ 분노 조절 테스트 전용 ══════════ */
+/* 문항 그림 바탕 — 갈래마다 색 */
+.qill.p-fu{background:linear-gradient(145deg,#ffedd5,#fed7aa)}
+.qill.p-ou{background:linear-gradient(145deg,#fee2e2,#fecaca)}
+.qill.p-in{background:linear-gradient(145deg,#fef3c7,#fde68a)}
+.qill.p-ct{background:linear-gradient(145deg,#cffafe,#a5f3fc)}
+.qill.p-sc{background:linear-gradient(145deg,#ffe4e6,#fecdd3)}
+@media (prefers-color-scheme:dark){
+  .qill.p-fu{background:linear-gradient(145deg,#4a250c,#381a06)}
+  .qill.p-ou{background:linear-gradient(145deg,#4a1414,#380d0d)}
+  .qill.p-in{background:linear-gradient(145deg,#463a10,#362c08)}
+  .qill.p-ct{background:linear-gradient(145deg,#0f3a44,#0a2c34)}
+  .qill.p-sc{background:linear-gradient(145deg,#4a1424,#380d1a)}}
+/* 답 칸 막대는 좋고 나쁨이 아니라 「얼마나 그런가」라 한 가지 색으로 */
+.opts.neutral .opt .pips i.f{background:var(--accent)}
+/* 상황 문제 — 문장이 길어 조금 작게 */
+.qtext.scene{font-size:17px;line-height:1.55}
+/* 둘 중 고르기 — 문장이 길어 줄바꿈되는 큰 단추 */
+.opt.pair{min-height:76px;padding:14px 14px;font-size:16px;line-height:1.5;align-items:center}
+.opt.pair .ab{flex:0 0 auto;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:14px;font-weight:900;
+  border:2px solid var(--line);color:var(--muted)}
+.opt.pair .ot{flex:1;min-width:0}
+.opt.pair.on .ab{border-color:var(--accent);background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.opt.pair.on .ab{color:var(--afg)}}
+.opts.scene{gap:10px}
+.opt[data-v="0"] .pips i.f,.opt[data-v="25"] .pips i.f{background:var(--lv0)}
+.opt[data-v="75"] .pips i.f{background:var(--lv2)}
+.opt[data-v="50"] .pips i.f{background:var(--lv1)}
+.opt[data-v="100"] .pips i.f{background:var(--lv3)}
+.opts.three .opt[data-v="50"] .pips i.f{background:var(--lv1)}
+.opts.three .opt[data-v="100"] .pips i.f{background:var(--lv3)}
+/* 자기애 지도 */
+.mapw{margin:6px 0 2px}
+.map{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.map .mq{stroke:var(--card);stroke-width:2}
+.map .mq.volcano{fill:#fee2e2}.map .mq.lake{fill:#cffafe}.map .mq.bomb{fill:#ffe4e6}.map .mq.cooker{fill:#fef3c7}
+.map .mq.on{stroke:var(--accent);stroke-width:3}
+.map .mt{font-size:12.5px;font-weight:800;fill:#7f879a;font-family:inherit}
+.map .mt.on{fill:#2e1065;font-size:14px}
+.map .ax{stroke:var(--fg);stroke-width:2;opacity:.7}
+.map .al{font-size:10.5px;font-weight:700;fill:var(--muted)}
+.map .halo{fill:color-mix(in srgb,var(--accent) 28%,transparent)}
+.map .pt{fill:var(--accent);stroke:#fff;stroke-width:3}
+.mdot{transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)));opacity:0;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.mdot.in{transform:none;opacity:1}
+@media (prefers-color-scheme:dark){
+  .map .mq.volcano{fill:#4a1414}.map .mq.lake{fill:#0f3a44}.map .mq.bomb{fill:#4a1424}.map .mq.cooker{fill:#43300c}
+  .map .mt{fill:#9aa3b6}.map .mt.on{fill:#fff}}
+/* 강점·조심할 점 */
+.two{display:grid;gap:4px 16px}
+@media (min-width:600px){.two{grid-template-columns:1fr 1fr}}
+ul.chk{margin:6px 0 0;padding:0;list-style:none}
+ul.chk li{position:relative;padding:7px 0 7px 26px;font-size:14px;font-weight:600;line-height:1.6;border-bottom:1px dashed var(--line)}
+ul.chk li:last-child{border-bottom:0}
+ul.chk li::before{content:'✓';position:absolute;left:4px;top:7px;font-weight:900;color:var(--ok)}
+ul.chk.warn li::before{content:'!';left:8px;color:var(--warn)}
+/* 옆 칸 네 칸 그림 */
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.quad .q{padding:10px 8px;border-radius:12px;font-size:12.5px;line-height:1.4;text-align:center}
+.quad .q b{display:block;font-size:13px;font-weight:800}
+.quad .q small{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-top:2px}
+.quad .volcano{background:#fee2e2}.quad .lake{background:#cffafe}.quad .bomb{background:#ffe4e6}.quad .cooker{background:#fef3c7}
+@media (prefers-color-scheme:dark){.quad .volcano{background:#4a1414}.quad .lake{background:#0f3a44}.quad .bomb{background:#4a1424}.quad .cooker{background:#43300c}}
+.hist .he{flex:0 0 auto;font-size:16px;line-height:1;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+
+/* 친구가 보낸 결과 */
+#friendCard{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.fhi{margin:0 0 4px;font-size:13px;font-weight:800;color:var(--accent)}
+
+/* ══════════ 옆 칸 ══════════ */
+.hist{margin:0;padding:0;list-style:none}
+.hist li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;font-weight:700}
+.hist li:last-child{border-bottom:0}
+.hist .hd{flex:0 0 auto;width:76px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hist .hb{flex:1 1 auto;height:9px;border-radius:99px;background:var(--line);overflow:hidden}
+.hist .hb i{display:block;height:100%;border-radius:99px}
+.hist .hs{flex:0 0 auto;width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.how dl{margin:0;font-size:13px;line-height:1.6}
+.how dt{font-weight:800;margin-top:8px}
+.how dt:first-child{margin-top:0}
+.how dd{margin:2px 0 0;color:var(--muted);font-weight:600}
+.lvls{margin:10px 0 0;padding:0;list-style:none;font-size:12.5px;font-weight:700}
+.lvls li{display:flex;align-items:center;gap:8px;padding:4px 0}
+.lvls i{width:12px;height:12px;border-radius:4px;flex:0 0 auto}
+
+/* ══════════ 안내 글 ══════════ */
+#info .card p,#info .card li{font-size:14.5px;line-height:1.8}
+#info .card p{margin:0 0 10px}
+#info ul,#info ol{padding-left:20px;margin:0 0 10px}
+.tbl{overflow-x:auto;margin:0 0 12px}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.6}
+.tbl th{background:var(--card2);font-weight:800;white-space:nowrap}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-size:15px;font-weight:800;padding:10px 0;min-height:44px;line-height:1.5}
+.faq details p{margin:0 0 10px;font-size:14px;line-height:1.8;color:var(--muted);font-weight:600}
+.rel{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{display:inline-flex;align-items:center;min-height:40px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card2);color:var(--fg);font-size:13.5px;font-weight:700;text-decoration:none}
+.rel a:hover{border-color:var(--accent)}
+footer{text-align:center;font-size:12px;font-weight:600;color:var(--muted);padding:6px 0 18px;line-height:1.7}
+
+#toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:99;max-width:min(92vw,460px);
+  padding:11px 16px;border-radius:12px;background:#1f1b17;color:#fff;font-size:13.5px;font-weight:700;line-height:1.5;
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.bar .tr i,.qbar i,.mdot{transition:none}}
+@media print{.ad-slot,#anchor,.iabar,header .tag,.actions,.side,#info,footer{display:none !important}}
+
+/* 취향 — 젊은 취향 · 어른 취향 두 칸 막대 */
+.talk{margin:6px 0 0}
+.tk-b{display:flex;height:34px;border-radius:99px;overflow:hidden;font-size:13px;font-weight:800}
+.tk-b span{display:flex;align-items:center;white-space:nowrap;overflow:hidden;min-width:0}
+.tk-e{background:#a5f3fc;color:#155e75;padding-left:12px}
+.tk-s{background:#fed7aa;color:#9a3412;justify-content:flex-end;padding-right:12px}
+@media (prefers-color-scheme:dark){.tk-e{background:#0f4a56;color:#cffafe}.tk-s{background:#5a2a0e;color:#ffedd5}}
+.tk-n{margin:8px 0 0;font-size:14px;line-height:1.65}
+.tk-q{margin:6px 0 0;font-size:13.5px;color:var(--muted);font-weight:600;padding:8px 12px;border-radius:12px;background:var(--card2);border:1px dashed var(--line)}
+.tk-q b{color:var(--fg)}
+
+/* 실제 나이 칸 */
+.realw{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:0 0 14px;padding:12px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line)}
+.realw > span:first-child{font-size:14px;font-weight:700}
+.realw small{font-size:12px;font-weight:600;color:var(--muted)}
+.reali{display:flex;align-items:center;gap:6px}
+.reali input{width:84px;min-height:46px;padding:8px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--fg);
+  font:inherit;font-size:18px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+.reali input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.reali em{font-style:normal;font-weight:800}
+/* 큰 나이 */
+.big{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;margin:8px 0 6px;padding:16px 12px;border-radius:18px;
+  background:color-mix(in srgb,var(--agc,var(--accent)) 9%,var(--card));border:1.5px solid color-mix(in srgb,var(--agc,var(--accent)) 30%,transparent)}
+.big .be{font-size:40px;line-height:1;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.big .bn{font-size:22px;font-weight:900}
+.big .bn b{font-size:64px;line-height:1;color:var(--agc,var(--accent));font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-right:2px}
+.big .badge{flex:0 0 100%;text-align:center}
+.big .badge{font-size:15px;font-weight:900;color:var(--agc,var(--accent))}
+#resCard .lsum{text-align:center}
+/* 실제 나이와 견주기 */
+.gap{display:flex;gap:12px;align-items:center;margin:12px 0 0;padding:12px 14px;border-radius:14px;background:var(--infobg)}
+.gap .gi{font-size:30px;line-height:1;flex:0 0 auto;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.gap p{margin:0;font-size:13.5px;font-weight:600;line-height:1.6;color:var(--muted)}
+.gap .gh{font-size:15.5px;font-weight:800;color:var(--fg)}
+
+/* 친구와 견주기 */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px 10px;margin:12px 0 0;padding:14px;border-radius:14px;
+  background:color-mix(in srgb,var(--accent) 7%,var(--card));border:1.5px dashed color-mix(in srgb,var(--accent) 40%,transparent)}
+.vs .vp{text-align:center;min-width:0}
+.vs .vp small{display:block;font-size:12px;font-weight:800;color:var(--muted)}
+.vs .vp b{display:block;font-size:30px;font-weight:900;font-variant-numeric:tabular-nums}
+.vs .vp.me b{color:var(--accent)}
+.vs .vp span{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.vs .vx{font-size:14px;font-weight:900;color:var(--accent2)}
+.vs .vl{grid-column:1 / -1;margin:4px 0 0;text-align:center;font-size:14.5px;font-weight:700}
+/* 계산 과정 */
+.calc{margin:6px 0 0}
+.cbar{display:flex;height:22px;border-radius:99px;overflow:hidden;background:var(--line)}
+.cs{display:block;min-width:0}
+.c0{background:#ea580c}.c1{background:#dc2626}.c2{background:#b45309}.c3{background:#0891b2}.ce{background:transparent}
+.clist{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px;font-weight:600}
+.clist li{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.clist li i{width:12px;height:12px;border-radius:4px;flex:0 0 auto}
+.clist li b{margin-left:auto;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clist li.ct{border-bottom:0;font-weight:800;padding-left:20px}
+.clist li.ct b{font-size:17px;color:var(--agc,var(--accent))}
+/* 취향 고른 것 */
+.picks{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.picks li{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:99px;font-size:12.5px;font-weight:700;line-height:1.4}
+.picks li span{font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.picks li.h0{background:#e0f2fe;color:#075985}.picks li.h1{background:#fef9c3;color:#854d0e}.picks li.h2{background:#ffedd5;color:#9a3412}.picks li.h3{background:#fee2e2;color:#991b1b}
+@media (prefers-color-scheme:dark){.picks li.h0{background:#0c3a52;color:#e0f2fe}.picks li.h1{background:#3f3510;color:#fef9c3}.picks li.h2{background:#4a250c;color:#ffedd5}.picks li.h3{background:#4a1414;color:#fee2e2}}
+.tk-l{display:flex;justify-content:space-between;margin:5px 2px 0;font-size:12.5px;font-weight:700;color:var(--muted)}
+
+/* ── 분노 조절 테스트 덧붙임 ── */
+.big .be .thermo{width:30px;height:90px;display:block}
+.thermo .tb0{fill:var(--card2);stroke:var(--line);stroke-width:2}
+.thermo .tf{fill:var(--agc,var(--accent))}
+.big .bn{white-space:nowrap}
+.bar .tb{font-style:normal;font-size:11px;font-weight:900;color:#fff;background:var(--accent);padding:2px 7px;border-radius:99px;margin-left:4px;vertical-align:1px}
+@media (prefers-color-scheme:dark){.bar .tb{color:var(--afg)}}
+.bn-n{margin:10px 0 0;font-size:13.5px;font-weight:600;line-height:1.7;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--accent) 7%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+.bn-n b{font-weight:900}
+.opts.heat .opt .pips i.f{background:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- 인앱 브라우저 안내 띠 — 앱 안에서는 결과 그림 저장이 막힐 수 있다(테스트·링크 복사는 앱 안에서도 된다) -->
+<div class="iabar" id="iabar" role="note">
+  <div class="ia-t"><span id="iaMsg">앱 안에서는 결과 그림 저장이 안 될 수 있어요.</span><small id="iaSub">테스트와 결과 링크 복사는 그대로 돼요.</small></div>
+  <button class="ia-go" id="iaGo" type="button">다른 브라우저로 열기</button>
+  <button class="ia-x" id="iaX" type="button" aria-label="안내 닫기">✕</button>
+</div>
+<!-- 광고 자리 ① 맨 위 · 320×50 (모바일·PC 같은 크기) -->
+<div class="ad-slot ad-top" id="ad-top"></div>
+
+<header>
+  <h1 class="logo"><span class="ico" aria-hidden="true">🔥</span>분노 조절 테스트</h1>
+  <p class="tag"><b>문장 16 + 상황 8</b> · 화가 붙는 속도, 드러내는 방식, 가라앉히는 힘을 따로 재서 분노 온도를 계산합니다</p>
+</header>
+
+<div class="grid">
+<main id="main">
+  <!-- ══════════ 친구가 보낸 결과 (#r=) ══════════ -->
+  <section class="card hide" id="friendCard" aria-live="polite">
+    <p class="fhi">친구가 보낸 분노 조절 테스트 결과</p>
+    <div id="fBody"></div>
+    <button class="btn pri big1" id="fGo" type="button" style="margin-top:16px">나도 테스트하고 온도 견주기</button>
+  </section>
+
+  <!-- ══════════ 시작 ══════════ -->
+  <section class="card" id="startCard">
+    <h2>내 분노 온도는 몇 도일까?</h2>
+    <p class="lead">앞의 <b>16문항</b>은 화가 날 때의 나를 묻는 문장이에요(다섯 칸). 화가 얼마나 쉽게 붙는지(<b>불씨</b>), 밖으로 드러내는지(<b>터뜨림</b>), 속으로 쌓는지(<b>삼킴</b>), 얼마나 잘 가라앉히는지(<b>다스림</b>)를 잽니다. 뒤의 <b>8문항</b>은 「새치기」「연락 없는 지각」 같은 상황에서 얼마나 화가 나는지 골라 나의 <b>분노 버튼</b>을 찾아요. 되고 싶은 나 말고 <b>평소의 나</b>로 답해 주세요.</p>
+    <button class="btn pri big1" id="startBtn" type="button">분노 조절 테스트 시작</button>
+    <ul class="facts"><li>24문항 · 약 3분</li><li>회원가입 없음</li><li>답은 이 기기에만</li><li>계산 과정 공개</li></ul>
+    <div class="last hide" id="lastBox"></div>
+  </section>
+
+  <!-- ══════════ 문항 ══════════ -->
+  <section class="card hide" id="qCard" aria-live="polite">
+    <div class="qtop"><div class="qbar" aria-hidden="true"><i id="qBar"></i></div><span class="qnum" id="qNum">1 / 24</span></div>
+    <span class="qarea" id="qArea"></span>
+    <p class="qhint" id="qHint"></p>
+    <div class="qrow" id="qRow"><div class="qill" id="qIll" aria-hidden="true"></div><p class="qtext" id="qText"></p></div>
+    <div class="opts" id="opts" role="radiogroup" aria-labelledby="qHint"></div>
+    <div class="qnav"><button class="mini" id="qBack" type="button">← 이전 문항</button><button class="mini" id="qQuit" type="button">처음으로</button></div>
+  </section>
+
+  <!-- ══════════ 결과 ══════════ -->
+  <section class="card hide" id="resCard" aria-live="polite">
+    <div class="rhead"><span>🔥 나의 분노 온도</span><span id="rDate"></span></div>
+    <div class="big" id="rBig"><span class="be" id="rLvE" aria-hidden="true"></span><span class="bn"><b id="rAge">0</b>℃</span><span class="badge" id="rBadge"></span></div>
+    <p class="lsum" id="rSum"></p>
+    <div id="rGap"></div>
+    <div class="type" id="rType"><div class="te" id="rTe"></div><div><h3 id="rTn"></h3><p id="rTd"></p></div></div>
+    <h3>나의 분노 지도</h3>
+    <div class="mapw" id="rMap"></div>
+
+    <h3>분노 온도는 이렇게 계산했어요</h3>
+    <div id="rCalc"></div>
+    <h3>네 갈래</h3>
+    <div class="bars" id="rBars"></div>
+    <p class="bnote">갈래마다 4문항의 평균이에요. 지도의 가로는 삼킴, 세로는 터뜨림이고 기준선은 둘 다 50점입니다.</p>
+
+    <h3>나의 분노 버튼</h3>
+    <div id="rBtn"></div>
+
+    <div class="two">
+      <div><h3>👍 이런 점이 힘이 돼요</h3><ul class="chk" id="rGood"></ul></div>
+      <div><h3>⚠️ 이런 순간을 살펴봐요</h3><ul class="chk warn" id="rCare"></ul></div>
+    </div>
+    <h3 id="rTipH">이렇게 해 보세요</h3>
+    <ol class="tips" id="rTips"></ol>
+    <div class="help hide" id="rHelp"></div>
+    <div class="cmp hide" id="rCmp"></div>
+
+    <div class="actions">
+      <button class="btn pri" id="saveImg" type="button">결과 그림 저장</button>
+      <button class="btn" id="copyLink" type="button">결과 링크 복사</button>
+      <button class="btn" id="copyText" type="button">결과 글 복사</button>
+    </div>
+    <div class="actions" style="margin-top:8px"><button class="mini" id="again" type="button">처음으로 · 다시 하기</button></div>
+    <p class="disc">분노 조절 테스트는 화를 다루는 내 습관을 돌아보는 참고용이며, 의학적·심리학적 진단이 아닙니다. 「분노조절장애」 같은 진단은 전문가의 면담으로만 내릴 수 있고, 그날의 기분·피로에 따라 결과가 달라질 수 있어요.</p>
+  </section>
+
+  <!-- 광고 자리 ③ 완료 카드 · 300×250 — 결과 그림을 저장한 뒤에만 본문에 펼친다(화면을 덮지 않는다) -->
+  <section class="card hide" id="doneCard" aria-live="polite">
+    <h2><span>✅ 저장 완료</span><button class="mini" id="doneX" type="button">닫기</button></h2>
+    <p class="dmsg" id="doneMsg"></p>
+    <ol class="dsteps" id="doneSteps"></ol>
+    <div class="dwarn hide" id="doneInapp">앱 안에서는 그림 저장이 안 될 수 있어요. <button type="button" id="doneGo">다른 브라우저로 열기</button></div>
+    <div id="doneAd"><span class="ad-lab">광고</span><div class="ad-slot" id="ad-done"></div></div>
+  </section>
+</main>
+
+<aside class="side">
+  <!-- 광고 자리 ② PC 옆 칸 맨 위 · 320×50 (휴대폰에서는 숨김) -->
+  <div class="ad-slot" id="ad-side"></div>
+  <section class="card" id="histCard">
+    <h2><span>지난 결과</span><button class="mini hide" id="histClear" type="button">기록 지우기</button></h2>
+    <div id="histBody"></div>
+  </section>
+  <section class="card how">
+    <h2>네 가지 분노 유형</h2>
+    <div class="quad" aria-label="터뜨림과 삼킴으로 나눈 네 가지 유형">
+      <div class="q volcano"><b>🌋 바로 터지는 화산형</b><small>터뜨림 ↑</small></div>
+      <div class="q bomb"><b>💣 참다 터지는 시한폭탄형</b><small>둘 다 ↑</small></div>
+      <div class="q lake"><b>🏞️ 잔잔한 호수형</b><small>둘 다 ↓</small></div>
+      <div class="q cooker"><b>🍲 꾹 참는 압력밥솥형</b><small>삼킴 ↑</small></div>
+    </div>
+    <p class="muted small" style="margin:8px 0 0">가로는 삼킴(속으로 쌓음), 세로는 터뜨림(밖으로 드러냄)이고 둘 다 50점이 기준입니다.</p>
+    <ul class="lvls">
+      <li><i style="background:var(--tp0)"></i>0~20℃ 시원한 얼음물</li>
+      <li><i style="background:var(--tp1)"></i>21~35℃ 미지근한 물</li>
+      <li><i style="background:var(--tp2)"></i>36~50℃ 데워지는 주전자</li>
+      <li><i style="background:var(--tp3)"></i>51~65℃ 보글보글 끓는 물</li>
+      <li><i style="background:var(--tp4)"></i>66~80℃ 펄펄 끓는 냄비</li>
+      <li><i style="background:var(--tp5)"></i>81~100℃ 넘치기 직전</li>
+    </ul>
+  </section>
+</aside>
+</div>
+
+<div id="info">
+<section class="card" id="guide">
+  <h2>분노 조절이 잘 안 된다는 건 어떤 뜻일까?</h2>
+  <p>화(분노)는 부당하거나 위협적인 일에 맞서게 해 주는 자연스러운 감정입니다. 문제는 화가 나는 것 자체가 아니라 <b>너무 쉽게, 너무 자주, 너무 세게</b> 나거나, 반대로 <b>말하지 못하고 속에 계속 쌓일 때</b>예요. 그래서 이 테스트는 「화가 많다·적다」 한 줄로 끝내지 않고 화가 붙는 속도와 드러내는 방식, 가라앉히는 힘을 나눠서 봅니다.</p>
+  <p>흔히 쓰는 <b>「분노조절장애」는 정식 진단 이름이 아닙니다.</b> 정신의학에서는 순간적으로 참지 못하고 말이나 행동으로 크게 폭발하는 일이 반복되는 경우를 「간헐적 폭발장애」로 따로 진단하는데, 이는 전문가가 면담으로 판단합니다. 이 테스트는 진단이 아니라 내 화의 모양을 돌아보는 자가 점검이에요.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>갈래</th><th>높을 때 흔한 모습</th><th>온도 계산</th></tr></thead>
+    <tbody>
+      <tr><td>🔥 불씨</td><td>사소한 일에도 짜증이 확 올라오고 몸이 먼저 달아오른다</td><td>× 0.35</td></tr>
+      <tr><td>💥 터뜨림</td><td>목소리가 커지고 말이 거칠어지거나 문을 쾅 닫는다</td><td>× 0.25</td></tr>
+      <tr><td>🫙 삼킴</td><td>괜찮은 척하지만 속상한 일이 며칠씩 머리에서 맴돈다</td><td>× 0.25</td></tr>
+      <tr><td>🧊 다스림</td><td>숨 고르기·자리 피하기로 스스로 가라앉힌다</td><td>(100 − 점수) × 0.15</td></tr>
+    </tbody>
+  </table></div>
+  <p>터뜨림과 삼킴은 반대말이 아닙니다. 평소엔 참다가 쌓이면 한꺼번에 터지는 사람은 두 점수가 모두 높게 나와요. 그래서 두 점수를 지도의 가로·세로로 따로 놓고 네 가지 유형으로 나눕니다.</p>
+</section>
+
+<section class="card">
+  <h2>네 가지 분노 유형 — 같은 70℃라도 다른 이유</h2>
+  <ul>
+    <li><b>🌋 바로 터지는 화산형</b> (터뜨림 ↑ · 삼킴 ↓) — 그 자리에서 바로 드러내고 뒤끝은 짧아요. 터지는 순간의 말이 상대에게 오래 남는 게 숙제예요.</li>
+    <li><b>🍲 꾹 참는 압력밥솥형</b> (삼킴 ↑ · 터뜨림 ↓) — 겉으로는 조용하지만 속으로 쌓아요. 오래 참으면 답답함·두통처럼 몸으로 나타나기도 해요.</li>
+    <li><b>💣 참다 터지는 시한폭탄형</b> (둘 다 ↑) — 참다가 한꺼번에 크게 터져요. 터질 때 지난 일까지 쏟아져 싸움이 커지기 쉬워요.</li>
+    <li><b>🏞️ 잔잔한 호수형</b> (둘 다 ↓) — 쌓지도 터뜨리지도 않고 흘려보내요. 다만 꼭 해야 할 말까지 넘기지 않는지 살펴볼 만해요.</li>
+  </ul>
+  <p>유형은 화를 <b>어떻게 드러내는지</b>, 온도는 화가 <b>얼마나 뜨거운지</b>를 보여 줍니다. 같은 화산형이라도 불씨가 낮고 다스림이 높으면 온도가 낮게 나오고, 같은 호수형이라도 불씨가 높으면 온도가 올라가요.</p>
+</section>
+
+<section class="card">
+  <h2>분노 온도 계산법과 분노 버튼</h2>
+  <ul>
+    <li><b>1부 문장 16문항</b> — 불씨·터뜨림·삼킴·다스림 네 갈래 × 4문항, 다섯 칸(0~100점). 갈래마다 1문항은 거꾸로 채점합니다(예: 「웬만한 일은 그럴 수도 있지 하고 넘긴다」에 「매우 그렇다」면 불씨 0점).</li>
+    <li><b>분노 온도</b> = 불씨 × 0.35 + 터뜨림 × 0.25 + 삼킴 × 0.25 + (100 − 다스림) × 0.15 → 반올림, 0~100℃</li>
+    <li><b>2부 상황 8문항</b> — 「괜찮다 · 살짝 거슬린다 · 꽤 화가 난다 · 폭발할 것 같다」 네 칸(0~3점). 무시당할 때·손해 볼 때·기다릴 때·간섭받을 때 네 버튼마다 두 상황을 더해(0~6점) 가장 큰 버튼을 찾습니다. 분노 버튼은 온도에 더하지 않아요.</li>
+  </ul>
+  <p>예를 들어 불씨 60점, 터뜨림 70점, 삼킴 40점, 다스림 50점이라면 21 + 17.5 + 10 + 7.5 = 56℃(보글보글 끓는 물)입니다. 계수는 화가 붙는 쉬움(불씨)을 가장 무겁게 두고, 터뜨리든 삼키든 쌓인 화는 똑같이 무겁게 본다는 뜻으로 정한 값이며, 많은 사람의 응답으로 기준을 맞춘 표준화 검사가 아닙니다.</p>
+</section>
+
+<section class="card">
+  <h2>화가 날 때 바로 써먹는 다스리는 법</h2>
+  <h3 style="margin-top:4px">화가 치미는 순간</h3>
+  <ol>
+    <li><b>6초 세기</b> — 화가 가장 뜨거운 순간은 짧습니다. 속으로 여섯까지 세는 것만으로 첫마디가 달라져요.</li>
+    <li><b>숨을 길게 내쉬기</b> — 4초 들이마시고 6초 내쉬기를 세 번. 내쉬는 숨을 길게 하면 두근거림이 빨리 가라앉아요.</li>
+    <li><b>자리 잠깐 피하기</b> — 「10분 뒤에 얘기하자」고 말하고 물 한 잔 마시거나 바깥 공기를 쐬세요. 피하는 게 아니라 식히는 거예요.</li>
+  </ol>
+  <h3>화가 지나간 뒤</h3>
+  <ol>
+    <li><b>「나」로 시작해 말하기</b> — 「너는 왜」 대신 「나는 ~해서 서운했어」로 시작하면 같은 내용도 싸움 대신 대화가 됩니다.</li>
+    <li><b>분노 기록 남기기</b> — 언제·무엇 때문에·몇 점만큼 화가 났는지 짧게 적어 보세요. 2주만 모아도 내 분노 버튼이 보여요.</li>
+    <li><b>몸 챙기기</b> — 잠이 모자라거나 배고프거나 지친 날엔 불씨가 커집니다. 화가 잦은 주엔 잠과 식사부터 챙기세요.</li>
+  </ol>
+  <p>화 때문에 물건을 부수거나 누군가를 다치게 할까 걱정될 만큼 자주 폭발한다면, 혼자 참기보다 정신건강 상담(1577-0199)이나 가까운 정신건강복지센터·병원에 도움을 청하세요. 화를 다루는 법은 상담에서 연습으로 배울 수 있습니다.</p>
+</section>
+
+<section class="card faq">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>분노 온도가 높게 나왔어요. 분노조절장애인가요?</summary>
+    <p>아닙니다. 이 테스트는 진단 도구가 아니라 화를 다루는 습관을 돌아보는 자가 점검이에요. 다만 온도가 높고 「터뜨림」이 높으며 「다스림」이 낮다면, 화 때문에 관계나 일에 문제가 생기고 있지 않은지 살펴볼 만해요. 그런 일이 자주 반복된다면 전문가와 이야기해 보세요.</p></details>
+  <details><summary>화를 참는 편인데 왜 온도가 높게 나오나요?</summary>
+    <p>참는 것(삼킴)도 화가 없어진 게 아니라 안에 쌓인 것이라 온도에 똑같이 더합니다. 압력밥솥형이나 시한폭탄형은 겉으로 조용해도 온도가 높게 나올 수 있어요. 쌓인 화를 작게 자주 꺼내는 연습이 도움이 됩니다.</p></details>
+  <details><summary>분노 버튼은 왜 온도에 더하지 않나요?</summary>
+    <p>상황 문항은 「무엇이 나를 화나게 하는지」를 찾기 위한 것이라, 화가 얼마나 뜨거운지(온도)와 따로 보여 줍니다. 같은 온도라도 버튼이 다르면 대처법이 달라지기 때문이에요.</p></details>
+  <details><summary>할 때마다 결과가 조금씩 달라요.</summary>
+    <p>그날의 기분·피로·최근에 있었던 일에 따라 답이 달라지기 때문이에요. 정상입니다. 지난 결과가 이 기기에 남으니 몇 주 뒤에 다시 해 보고 온도가 얼마나 달라졌는지 견줘 보세요.</p></details>
+  <details><summary>친구에게 링크를 보내면 무엇이 보이나요?</summary>
+    <p>링크에는 네 갈래 점수와 상황 8문항에서 고른 칸만 들어 있어, 친구는 내 분노 온도·유형·지도를 볼 수 있습니다. 문장 문항별 답은 들어 있지 않아요. 친구가 링크를 열고 테스트를 마치면 두 사람 온도를 나란히 보여 줍니다.</p></details>
+  <details><summary>답한 내용이 어디로 보내지나요?</summary>
+    <p>어디로도 보내지 않습니다. 계산은 모두 이 브라우저 안에서 하고, 지난 결과(네 갈래 점수·상황 답·날짜)는 이 기기의 브라우저 저장소에만 남습니다.</p></details>
+</section>
+
+<section class="card">
+  <h2>같이 보면 좋은 도구</h2>
+  <div class="rel"><a href="https://hwj-hub.github.io/burnout_test/" target="_blank" rel="noopener">번아웃 테스트</a><a href="https://hwj-hub.github.io/self_esteem_test/" target="_blank" rel="noopener">자존감 테스트</a><a href="https://hwj-hub.github.io/empathy_test/" target="_blank" rel="noopener">공감능력 테스트</a><a href="https://hwj-hub.github.io/narcissist_test/" target="_blank" rel="noopener">나르시시스트 테스트</a><a href="https://hwj-hub.github.io/mental_age_test/" target="_blank" rel="noopener">정신연령 테스트</a><a href="https://hwj-hub.github.io/white_noise/" target="_blank" rel="noopener">백색소음 만들기</a></div>
+</section>
+</div>
+
+<footer>분노 조절 테스트 · 무료 · 회원가입 없음 · 답은 서버로 보내지 않습니다<br>이 테스트는 참고용 자가 점검이며 의학적·심리학적 진단을 대신하지 않습니다.</footer>
+</div>
+
+<!-- 앱 안(네이버·카카오톡 등) 안내 창 -->
+<div class="iamodal" id="iaModal" role="dialog" aria-modal="true" aria-labelledby="iaTitle">
+  <div class="iasheet">
+    <div class="iaic">📱</div>
+    <h2 id="iaTitle">앱 안에서는 그림 저장이 안 될 수 있습니다</h2>
+    <p class="iap" id="iaDesc"></p>
+    <ol class="iasteps" id="iaSteps"></ol>
+    <button class="iabtn" id="iaGo2" type="button">크롬에서 열기</button>
+    <p class="iafine"><button type="button" id="iaStay">그냥 볼게요</button></p>
+  </div>
+</div>
+<!-- 광고 자리 ④ 하단 오버형 · 320×50 — 아래쪽 안내 글을 읽는 구간에서만 올라오고, 문항·결과를 보는 중에는 내려가 있습니다. -->
+<div id="anchor"><span class="amk">광고</span><div class="ad-slot" id="ad-anchor"></div>
+  <button class="axl" id="anchorX" type="button" aria-label="광고 닫기">✕</button></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ════════════════════════════════════════════════════════════
+   분노 조절 테스트 — 라이브러리 없이 순수 JS, 서버 없음
+   24문항(문장 16 · 상황 8) → 분노 온도(계산 과정 공개) · 터뜨림 × 삼킴 지도 · 네 유형 · 분노 버튼
+   친구 결과와 견주기 · 결과 그림 PNG · 결과 링크(#r=) · 지난 결과(localStorage)
+   ════════════════════════════════════════════════════════════ */
+const $ = id => document.getElementById(id);
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ESC[c]);
+let toastT = 0;
+function toast(msg, ms) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), ms || 2600);
+}
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+/* ── 받침 따라 조사 ── 이름 뒤에는 되도록 「님」을 붙여 조사를 피하지만, 그래도 필요한 곳에서 쓴다 */
+function hasBatchim(s) {
+  const c = String(s).trim().slice(-1); const code = c.charCodeAt(0);
+  if (code >= 0xAC00 && code <= 0xD7A3) return (code - 0xAC00) % 28 !== 0;
+  if (/[0-9]/.test(c)) return '0136789'.indexOf(c) >= 0;
+  if (/[a-z]/i.test(c)) return /[lmnr]/i.test(c);
+  return false;
+}
+const josa = (s, a, b) => s + (hasBatchim(s) ? a : b);
+
+function copyText(text, okMsg) {
+  const done = () => toast(okMsg || '복사했어요.');
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(text, done);
+}
+const canvasBlob = (cv, type, q) => new Promise((res, rej) => cv.toBlob(b => b ? res(b) : rej(new Error('toBlob')), type || 'image/png', q));
+function download(blob, name) {
+  if (IA.on) { downloadInApp(blob, name); return; }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem('anger_test.' + k) || 'null'); localStorage.setItem('anger_test.' + k, JSON.stringify(v)); } catch (e) { return null; } }
+
+const baseUrl = () => location.href.split('#')[0].split('?')[0];
+function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+/* ════════════════════════════════════════════════════════════
+   문항·유형·설명 데이터
+   분노 조절 테스트 (24문항)
+      · 1부 문장 16 — 네 갈래 × 4문항, 다섯 칸(0~100), 갈래마다 1문항은 거꾸로 채점(r)
+        불씨(쉽게 화가 나는 정도) · 터뜨림(밖으로 드러냄) · 삼킴(안으로 쌓음) · 다스림(가라앉히는 힘)
+      · 2부 분노 버튼 8 — 상황마다 네 칸(괜찮다 0 · 살짝 1 · 꽤 2 · 폭발 3), 버튼 네 가지 × 2상황
+      분노 온도 = 불씨 × 0.35 + 터뜨림 × 0.25 + 삼킴 × 0.25 + (100 − 다스림) × 0.15  (0~100℃)
+      유형 = 삼킴(가로) × 터뜨림(세로) 두 축 지도, 50점 기준 네 칸
+   ════════════════════════════════════════════════════════════ */
+
+const FACETS = {
+  fu: { n: '불씨', ico: '🔥', d: '작은 일에도 화가 쉽게 붙는 정도' },
+  ou: { n: '터뜨림', ico: '💥', d: '화를 말·표정·행동으로 밖에 드러내는 정도' },
+  in: { n: '삼킴', ico: '🫙', d: '화를 드러내지 않고 속으로 쌓아 두는 정도' },
+  ct: { n: '다스림', ico: '🧊', d: '화가 나도 숨을 고르고 가라앉히는 힘' }
+};
+const FACET_ORDER = ['fu', 'ou', 'in', 'ct'];
+/* 막대 색 — 좋고 나쁨이 아니라 갈래마다 고정 */
+const F_HEX = { fu: '#ea580c', ou: '#dc2626', in: '#b45309', ct: '#0891b2' };
+const STATES = [
+  { f: 'fu', il: ['😤', '⚡'], t: '사소한 일에도 짜증이 쉽게 올라온다' },
+  { f: 'ou', il: ['🗣️', '🔊'], t: '화가 나면 목소리가 커지거나 말이 거칠어진다' },
+  { f: 'in', il: ['🙂', '🫙'], t: '화가 나도 겉으로는 아무렇지 않은 척한다' },
+  { f: 'ct', il: ['🌬️', '🚶'], t: '화가 치밀면 숨을 고르거나 자리를 잠깐 피한다' },
+  { f: 'fu', il: ['⏳', '😠'], t: '기다리는 일이 길어지면 금방 초조해지고 화가 난다' },
+  { f: 'ou', il: ['🚪', '💢'], t: '화가 나면 문을 세게 닫거나 물건을 탁 내려놓는다' },
+  { f: 'in', il: ['🔁', '💭'], t: '속상했던 일이 며칠씩 머릿속에서 되풀이된다' },
+  { f: 'ct', il: ['🗨️', '🧘'], t: '화가 난 이유를 차분하게 말로 설명할 수 있다' },
+  { f: 'fu', il: ['🌡️', '😡'], t: '화가 나면 얼굴이 달아오르고 가슴이 두근거린다' },
+  { f: 'ou', il: ['💬', '😣'], t: '화났을 때 한 말을 나중에 후회한 적이 많다' },
+  { f: 'in', il: ['🤐', '😔'], t: '싫은 소리를 못 해서 혼자 끙끙 앓을 때가 많다' },
+  { f: 'ct', il: ['📱', '⏸️'], t: '화난 상태에서는 답장이나 중요한 결정을 잠시 미룬다' },
+  { f: 'fu', il: ['🤷', '🍃'], r: 1, t: '웬만한 일은 「그럴 수도 있지」 하고 넘긴다' },
+  { f: 'ou', il: ['🙊', '🕊️'], r: 1, t: '화가 나도 상대에게 소리치거나 비꼬지 않는다' },
+  { f: 'in', il: ['🗯️', '🤝'], r: 1, t: '서운한 일은 그때그때 말로 풀고 넘어간다' },
+  { f: 'ct', il: ['🌊', '🔥'], r: 1, t: '한번 화가 나면 마음대로 가라앉지 않는다' }
+];
+const SCALE5 = [
+  { v: 0, t: '전혀 아니다', e: '🙅' }, { v: 25, t: '아닌 편이다', e: '🤏' }, { v: 50, t: '보통이다', e: '😐' },
+  { v: 75, t: '그런 편이다', e: '🙂' }, { v: 100, t: '매우 그렇다', e: '💯' }
+];
+
+/* 2부 — 분노 버튼. b = 버튼 갈래(무시·손해·기다림·간섭), 두 상황씩 */
+const BUTTONS = {
+  ig: { n: '무시당할 때', e: '🙉', d: '내 말이나 존재가 가볍게 다뤄질 때', tip: '「무시당했다」는 느낌이 가장 큰 버튼이에요. 상대의 행동을 「나를 깔본다」로 읽기 전에, 바빴거나 못 들었을 가능성을 한 번 떠올려 보세요. 그래도 서운하면 「내 말이 끊겨서 아쉬웠어」처럼 내 느낌만 짧게 말하는 게 가장 잘 통해요.' },
+  un: { n: '손해 볼 때', e: '⚖️', d: '새치기·공 가로채기처럼 공평하지 않을 때', tip: '「불공평하다」는 느낌이 가장 큰 버튼이에요. 정의감이 강하다는 뜻이기도 해요. 다만 모든 불공평을 그 자리에서 바로잡으려 하면 내가 먼저 지쳐요. 꼭 따질 일과 넘길 일을 나누고, 따질 때는 사실과 바라는 점만 말해 보세요.' },
+  wt: { n: '기다릴 때', e: '⏰', d: '늦는 약속·느린 연결처럼 시간을 뺏길 때', tip: '「시간을 뺏긴다」는 느낌이 가장 큰 버튼이에요. 기다릴 일이 생기면 할 거리(읽을 글·음악·걷기)를 미리 정해 두세요. 자주 늦는 사람에게는 「10분 넘으면 먼저 연락해 줘」처럼 규칙을 미리 말해 두면 화낼 일이 줄어요.' },
+  ct: { n: '간섭받을 때', e: '👉', d: '잔소리·허락 없는 손대기처럼 내 영역이 침범될 때', tip: '「내 영역이 침범된다」는 느낌이 가장 큰 버튼이에요. 스스로 정하고 움직이는 걸 중요하게 여기는 사람에게 흔해요. 화가 쌓이기 전에 「이건 내가 할게」「쓰기 전에 말해 줘」처럼 선을 미리, 부드럽게 그어 두세요.' }
+};
+const BUTTON_ORDER = ['ig', 'un', 'wt', 'ct'];
+const SCENES = [
+  { b: 'ig', il: ['🗣️', '✂️'], q: '내가 말하는 중에 말을 자르고 자기 얘기만 할 때' },
+  { b: 'un', il: ['🧍', '↪️'], q: '줄을 서 있는데 누가 슬쩍 새치기할 때' },
+  { b: 'wt', il: ['⌚', '📵'], q: '약속에 30분 넘게 늦으면서 연락도 없을 때' },
+  { b: 'ct', il: ['👆', '😮‍💨'], q: '하려던 참인데 「빨리 좀 해」라는 소리를 들을 때' },
+  { b: 'ig', il: ['👋', '🙈'], q: '인사를 했는데 못 본 척 지나갈 때' },
+  { b: 'un', il: ['🏆', '🫳'], q: '같이 한 일인데 공을 다른 사람이 다 가져갈 때' },
+  { b: 'wt', il: ['☎️', '🎵'], q: '고객센터 연결이 20분째 안 될 때' },
+  { b: 'ct', il: ['🎒', '✋'], q: '내 물건을 허락 없이 쓰거나 만질 때' }
+];
+const SCALE4 = [
+  { v: 0, t: '괜찮다', e: '😌' }, { v: 1, t: '살짝 거슬린다', e: '😑' },
+  { v: 2, t: '꽤 화가 난다', e: '😠' }, { v: 3, t: '폭발할 것 같다', e: '🤬' }
+];
+
+/* 한 번에 이어서 푸는 문항 목록 — 문장 16개 다음에 상황 8개 */
+const ITEMS = STATES.map((c, i) => ({ k: 't', i, f: c.f, il: c.il, r: !!c.r })).concat(SCENES.map((c, i) => ({ k: 's', i, f: 'sc', il: c.il })));
+const N_STATES = STATES.length, N_SCENES = SCENES.length;
+
+/* 분노 온도 계산 — 계산 과정은 결과 화면에 그대로 보여 준다 */
+const TEMP = { fu: 0.35, ou: 0.25, in: 0.25, ct: 0.15 };
+/* 온도 구간 — 표준화된 기준이 아니라 결과를 읽기 쉽게 붙인 이름 */
+const LEVELS = [
+  { max: 20, name: '시원한 얼음물', e: '🧊', lv: 0, sum: '웬만한 일에는 화가 잘 붙지 않고, 붙어도 금방 식어요. 주변 사람들이 편하게 기대는 온도예요.' },
+  { max: 35, name: '미지근한 물', e: '💧', lv: 1, sum: '화가 날 때는 나지만 오래 끌지 않는 편이에요. 많은 사람이 이 언저리에 들어요.' },
+  { max: 50, name: '데워지는 주전자', e: '☕', lv: 2, sum: '평소엔 괜찮다가 피곤하거나 몇 가지가 겹치면 금방 데워져요. 내 분노 버튼을 알아 두면 훨씬 편해져요.' },
+  { max: 65, name: '보글보글 끓는 물', e: '🫖', lv: 3, sum: '화가 자주 끓어오르고, 한번 끓으면 가라앉는 데 시간이 걸려요. 화를 다루는 방법 몇 가지를 연습해 둘 때예요.' },
+  { max: 80, name: '펄펄 끓는 냄비', e: '🍲', lv: 4, sum: '화가 쉽게 끓고 쉽게 넘쳐요. 나도 지치고 가까운 사람과 부딪히기 쉬운 온도라, 식히는 습관이 꼭 필요해요.' },
+  { max: 100, name: '넘치기 직전', e: '🌋', lv: 5, sum: '화가 늘 가득 차 있어 작은 일에도 넘칠 수 있는 상태예요. 혼자 참거나 버티기보다 쉬는 시간과 도움이 필요한 온도예요.' }
+];
+const levelOf = t => LEVELS.find(L => t <= L.max) || LEVELS[LEVELS.length - 1];
+/* 구간 색 — 낮을수록 파랑, 높을수록 빨강 */
+const TEMP_HEX = ['#0284c7', '#0891b2', '#ca8a04', '#ea580c', '#dc2626', '#9f1239'];
+/* 갈래 막대 단계 */
+const FLV = [{ min: 70, name: '높음' }, { min: 50, name: '보통' }, { min: 30, name: '조금 낮음' }, { min: 0, name: '낮음' }];
+const fLv = v => FLV.findIndex(L => v >= L.min) < 0 ? 3 : FLV.findIndex(L => v >= L.min);
+
+/* 유형 — 가로 「삼킴」(속으로 쌓음) · 세로 「터뜨림」(밖으로 드러냄), 50점 기준 네 칸 */
+const CUT = 50;
+const TYPE_ORDER = ['volcano', 'cooker', 'bomb', 'lake'];
+const TYPES = {
+  volcano: {
+    n: '바로 터지는 화산형', e: '🌋', c: '#dc2626',
+    d: '화가 나면 그 자리에서 바로 드러내는 쪽이에요. 속에 쌓아 두지 않아 뒤끝은 짧지만, 터지는 순간의 말과 행동이 상대에게 오래 남을 수 있어요.',
+    good: ['감정을 숨기지 않아 무엇이 싫은지 분명하게 알려 줘요', '속에 쌓아 두지 않아 화가 오래가지 않아요', '부당한 일에 바로 목소리를 낼 줄 알아요'],
+    care: ['화난 순간의 말이 마음보다 세게 나가고 있지 않은지', '내가 금방 잊은 일을 상대는 오래 기억하고 있지 않은지', '큰 목소리 때문에 내 말의 내용이 묻히고 있지 않은지'],
+    tips: ['화가 치밀면 「6초 세고 말하기」를 해 보세요. 몸이 가장 뜨겁게 반응하는 순간은 짧아서, 몇 초만 넘겨도 말이 훨씬 부드러워져요.', '「너는 왜 늘」 대신 「나는 ~해서 속상했어」로 시작해 보세요. 같은 말도 싸움이 아니라 대화가 돼요.', '크게 화를 낸 뒤에는 짧게라도 먼저 사과해 보세요. 뒤끝 없는 장점이 상대에게도 전해져요.']
+  },
+  cooker: {
+    n: '꾹 참는 압력밥솥형', e: '🍲', c: '#b45309',
+    d: '화가 나도 겉으로는 티를 잘 안 내고 속으로 삭이는 쪽이에요. 주변에서는 「순하다」는 말을 듣지만, 말하지 못한 화가 안에서 계속 쌓이고 있을 수 있어요.',
+    good: ['감정에 휩쓸려 말실수를 하는 일이 적어요', '분위기를 깨지 않으려고 배려할 줄 알아요', '다툼이 크게 번지기 전에 스스로 멈출 줄 알아요'],
+    care: ['괜찮다고 말하면서 속으로는 전혀 괜찮지 않은지', '지난 일이 계속 떠올라 잠을 설치고 있지 않은지', '가슴이 답답하거나 머리가 아픈 날이 늘지 않았는지'],
+    tips: ['서운한 일은 그날 안에 한 문장으로라도 꺼내 보세요. 「아까 그 말은 조금 서운했어」면 충분해요.', '말로 꺼내기 어렵다면 종이나 휴대폰 메모에 있는 그대로 적어 보세요. 적는 것만으로도 속의 압력이 꽤 빠져요.', '빠르게 걷기·운동처럼 몸을 쓰는 시간을 정해 두세요. 쌓인 긴장을 풀어 주는 김 빼기 밸브가 돼요.']
+  },
+  bomb: {
+    n: '참다 터지는 시한폭탄형', e: '💣', c: '#9f1239',
+    d: '평소에는 꾹 참다가 어느 순간 한꺼번에 크게 터지는 쪽이에요. 참는 시간이 길었던 만큼 터질 때는 그동안 쌓인 일까지 같이 나와, 상대는 「갑자기 왜 저래?」라고 느끼기 쉬워요.',
+    good: ['웬만한 일은 참고 넘기려 애써요', '관계를 지키고 싶은 마음이 커요', '참을 만큼 참았다는 걸 스스로 알아차릴 줄 알아요'],
+    care: ['작은 서운함을 말하지 않고 모아 두고 있지 않은지', '터진 뒤에 「또 그랬다」며 자책하고 있지 않은지', '터질 때 지난 일까지 꺼내 싸움이 커지고 있지 않은지'],
+    tips: ['참는 것보다 「작게 자주 말하기」가 더 중요한 유형이에요. 서운함이 작을 때 바로 말하면 터질 일 자체가 줄어요.', '오늘 쌓인 화를 1~10점으로 매겨 보세요. 6점이 넘는 날은 미리 쉬거나 혼자 있는 시간을 만들어 두세요.', '터질 것 같으면 「지금은 말이 세게 나갈 것 같아, 10분 뒤에 얘기하자」라고 말하고 자리를 잠시 피하세요.']
+  },
+  lake: {
+    n: '잔잔한 호수형', e: '🏞️', c: '#0e7490',
+    d: '화를 쌓아 두지도, 세게 터뜨리지도 않는 쪽이에요. 화가 나는 일이 있어도 비교적 빨리 흘려보내고, 필요한 말은 차분하게 해요.',
+    good: ['화가 나도 말과 행동이 크게 흔들리지 않아요', '다툼 뒤에도 관계를 금방 회복해요', '주변 사람들이 마음 편하게 기대요'],
+    care: ['너무 빨리 넘기다 꼭 해야 할 말을 놓치고 있지 않은지', '내가 화가 났다는 걸 스스로도 못 알아차리고 있지 않은지'],
+    tips: ['지금의 여유는 큰 힘이에요. 다만 반복되는 불편함은 「괜찮아」로 넘기지 말고 한 번은 차분히 말해 두세요.', '아래 결과의 분노 버튼을 알아 두면, 평소와 다르게 화가 날 때 이유를 금방 찾을 수 있어요.', '화가 많은 친구에게 「나는 이렇게 넘겨」라고 방법을 나눠 보세요. 생각보다 큰 도움이 돼요.']
+  }
+};
+/* 걱정되는 갈래가 기준을 넘으면 연습 한 줄을 더한다 */
+const FACET_TIP = {
+  fu: '「불씨」가 높아요. 화가 잘 붙는 날은 대개 잠이 모자라거나 배고프거나 지친 날이에요. 화가 자주 나는 주에는 잠과 식사부터 챙겨 보세요.',
+  ct: '「다스림」이 낮아요. 화가 날 때 쓸 행동 하나를 미리 정해 두세요(물 한 잔·창문 열기·5분 걷기). 미리 정한 행동은 화난 순간에도 몸이 먼저 기억해요.'
+};
+
+/* ════════════════════════════════════════════════════════════
+   테스트 진행 · 채점 · 결과 화면
+   ════════════════════════════════════════════════════════════ */
+const S = { i: 0, ans: [], res: null, busy: false, friend: null };
+
+/* ── 채점 ── */
+/* 네 갈래마다 4문항 평균(거꾸로 문항은 100 - 답) + 상황 8개 답(0~3) */
+function scoreSelf(ans) {
+  const sum = {}, cnt = {};
+  FACET_ORDER.forEach(k => { sum[k] = 0; cnt[k] = 0; });
+  const trig = new Array(N_SCENES).fill(0);
+  ITEMS.forEach((it, i) => {
+    const v = ans[i];
+    if (typeof v !== 'number') return;
+    if (it.k === 't') { sum[it.f] += it.r ? 100 - v : v; cnt[it.f]++; }
+    else trig[it.i] = v;
+  });
+  return makeSelf(FACET_ORDER.map(k => cnt[k] ? Math.round(sum[k] / cnt[k]) : 0).concat(trig));
+}
+/* [네 갈래 점수 4 + 상황 답 8]만 있으면 나머지는 모두 계산된다 — 받은 링크(#r=)와 지난 결과도 이 길로 */
+function makeSelf(fArr) {
+  const facet = {};
+  FACET_ORDER.forEach((k, i) => { facet[k] = clamp(Math.round(fArr[i]), 0, 100); });
+  const trig = SCENES.map((c, i) => clamp(Math.round(fArr[4 + i] || 0), 0, 3));
+  /* 버튼 — 두 상황 합(0~6) */
+  const btn = {};
+  BUTTON_ORDER.forEach(k => { btn[k] = 0; });
+  SCENES.forEach((c, i) => { btn[c.b] += trig[i]; });
+  const bmax = Math.max.apply(null, BUTTON_ORDER.map(k => btn[k]));
+  const top = bmax > 0 ? BUTTON_ORDER.filter(k => btn[k] === bmax) : [];
+  /* 계산 과정 — 소수까지 더한 뒤 반올림 */
+  const parts = [facet.fu * TEMP.fu, facet.ou * TEMP.ou, facet.in * TEMP.in, (100 - facet.ct) * TEMP.ct];
+  const temp = clamp(Math.round(parts[0] + parts[1] + parts[2] + parts[3] + 1e-9), 0, 100);
+  const L = levelOf(temp);
+  const hiO = facet.ou >= CUT, hiI = facet.in >= CUT;
+  const type = hiO ? (hiI ? 'bomb' : 'volcano') : (hiI ? 'cooker' : 'lake');
+  return { f: FACET_ORDER.map(k => facet[k]).concat(trig), facet, trig, btn, bmax, top, temp, parts, level: L, lv: L.lv, type };
+}
+const tempColor = lv => 'var(--tp' + lv + ')';
+
+/* ── 시작 카드 ── */
+function initStart() {
+  $('startBtn').addEventListener('click', startTest);
+  showLast();
+}
+function showLast() {
+  const h = hist();
+  const box = $('lastBox');
+  if (!h.length) { box.classList.add('hide'); return; }
+  const r = h[h.length - 1], res = makeSelf(r.f);
+  box.innerHTML = '지난번(' + fmtD(r.d) + ') 분노 온도 <b>' + res.temp + '℃</b> · ' + esc(TYPES[res.type].n) +
+    '. 다시 해 보면 얼마나 달라졌는지 비교해 드려요. <button type="button" id="lastSee">지난 결과 보기</button>';
+  box.classList.remove('hide');
+  $('lastSee').addEventListener('click', () => showResult(res, { date: r.d, saved: true }));
+}
+
+/* ── 문항 ── */
+function startTest() {
+  S.i = 0; S.ans = new Array(ITEMS.length);
+  S.res = null;
+  showOnly('q');
+  renderQ();
+  window.scrollTo(0, 0);
+}
+function pips(j, n) { return '<span class="pips" aria-hidden="true">' + Array.from({ length: n }, (_, m) => '<i' + (m < j ? ' class="f"' : '') + '></i>').join('') + '</span>'; }
+function renderQ() {
+  const n = ITEMS.length, cur = S.ans[S.i], it = ITEMS[S.i];
+  $('qNum').textContent = (S.i + 1) + ' / ' + n;
+  $('qBar').style.width = (S.i / n * 100) + '%';
+  let area, hint, text, scale, kind, scene = false;
+  if (it.k === 't') {
+    area = '1부 · 화가 날 때의 나 (' + (it.i + 1) + '/' + N_STATES + ')';
+    hint = '평소의 나는 얼마나 그런가요?';
+    text = STATES[it.i].t;
+    scale = SCALE5;
+    kind = ' neutral';
+  } else {
+    area = '2부 · 나의 분노 버튼 (' + (it.i + 1) + '/' + N_SCENES + ')';
+    hint = '이럴 때 나는 얼마나 화가 날까요?';
+    text = SCENES[it.i].q;
+    scene = true;
+    scale = SCALE4;
+    kind = ' heat';
+  }
+  const opts = scale.map((o, j) => '<button class="opt" type="button" role="radio" aria-checked="' + (cur === o.v) + '" data-v="' + o.v + '">' +
+    '<span class="dot" aria-hidden="true"></span><span class="em" aria-hidden="true">' + o.e + '</span><span class="ot">' + o.t + '</span>' + pips(j, scale.length - 1) +
+    '<span class="k" aria-hidden="true">' + (j + 1) + '</span></button>').join('');
+  $('qArea').textContent = area;
+  $('qHint').textContent = hint;
+  $('qText').textContent = text;
+  $('qText').className = 'qtext' + (scene ? ' scene' : '');
+  const box = $('qIll');
+  box.className = 'qill p-' + it.f;
+  box.innerHTML = '<span class="m">' + it.il[0] + '</span><span class="b">' + it.il[1] + '</span>';
+  box.style.animation = 'none'; void box.offsetWidth; box.style.animation = '';
+  $('opts').className = 'opts' + kind;
+  $('opts').innerHTML = opts;
+  $('opts').querySelectorAll('.opt').forEach(b => { if (b.getAttribute('aria-checked') === 'true') b.classList.add('on'); });
+  $('qBack').disabled = S.i === 0;
+  $('qBack').style.visibility = S.i === 0 ? 'hidden' : 'visible';
+}
+function answer(v) {
+  if (S.busy) return;
+  S.ans[S.i] = v;
+  document.querySelectorAll('#opts .opt').forEach(b => { const on = b.dataset.v === String(v); b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+  S.busy = true;
+  /* 고른 칸이 잠깐 보이게 한 뒤 넘긴다 */
+  setTimeout(() => {
+    S.busy = false;
+    if (S.i < ITEMS.length - 1) { S.i++; renderQ(); keepQ(); }
+    else finish();
+  }, window.__fast ? 0 : 220);
+}
+const optVal = s => +s;
+/* 휴대폰에서 문항 카드가 화면 위로 밀려 있으면 다시 맞춘다 */
+function keepQ() {
+  const r = $('qCard').getBoundingClientRect();
+  if (r.top < 0 || r.top > window.innerHeight * 0.4) $('qCard').scrollIntoView({ block: 'start' });
+}
+function initQ() {
+  $('opts').addEventListener('click', e => { const b = e.target.closest('.opt'); if (b) answer(optVal(b.dataset.v)); });
+  $('qBack').addEventListener('click', () => { if (S.i > 0 && !S.busy) { S.i--; renderQ(); } });
+  $('qQuit').addEventListener('click', () => { if (S.ans.some(v => v !== undefined) && !confirm('지금까지 고른 답이 지워집니다. 처음으로 갈까요?')) return; showOnly('start'); });
+  document.addEventListener('keydown', e => {
+    if ($('qCard').classList.contains('hide') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target && e.target.tagName === 'INPUT') return;
+    const bs = [...document.querySelectorAll('#opts .opt')];
+    const k = /^[1-5]$/.test(e.key) ? +e.key : 0;
+    if (k && k <= bs.length) { e.preventDefault(); answer(optVal(bs[k - 1].dataset.v)); }
+    else if (e.key === 'Backspace' && S.i > 0) { e.preventDefault(); S.i--; renderQ(); }
+  });
+}
+function finish() {
+  $('qBar').style.width = '100%';
+  const d = ymd(new Date());
+  const res = scoreSelf(S.ans);
+  const prev = hist().slice(-1)[0] || null;
+  addHist({ d, f: res.f });
+  showResult(res, { date: d, prev, friend: S.friend });
+}
+
+/* ── 결과 ── */
+function fmtD(s) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? (+m[1]) + '. ' + (+m[2]) + '. ' + (+m[3]) + '.' : ''; }
+function barHTML(label, v, col, sub, show) {
+  return '<div class="bar" style="--bc:' + col + '"><div class="bt"><span style="color:var(--fg);font-size:13.5px;font-weight:800">' + label +
+    '</span><span>' + (show || '<b>' + v + '</b>점') + (sub ? ' · ' + sub : '') + '</span></div><div class="tr"><i data-w="' + v + '"></i></div></div>';
+}
+function facetBars(res) {
+  return FACET_ORDER.map(k => barHTML(FACETS[k].ico + ' ' + FACETS[k].n, res.facet[k], F_HEX[k], FLV[fLv(res.facet[k])].name)).join('');
+}
+const r1 = v => (Math.round(v * 10) / 10).toFixed(1).replace(/\.0$/, '');
+/* 온도 계산 과정 — 쌓인 막대(불씨·터뜨림·삼킴·다스림이 모자란 만큼) */
+function calcHTML(res) {
+  const p = res.parts, f = res.facet, tot = p[0] + p[1] + p[2] + p[3];
+  const seg = (cls, v, t) => v > 0.05 ? '<span class="cs ' + cls + '" style="flex:' + v.toFixed(2) + '" title="' + t + '"></span>' : '';
+  return '<div class="calc"><div class="cbar" role="img" aria-label="불씨 ' + r1(p[0]) + '도, 터뜨림 ' + r1(p[1]) + '도, 삼킴 ' + r1(p[2]) + '도, 다스림이 모자란 만큼 ' + r1(p[3]) + '도, 합계 ' + res.temp + '도">' +
+    seg('c0', p[0], '불씨') + seg('c1', p[1], '터뜨림') + seg('c2', p[2], '삼킴') + seg('c3', p[3], '다스림이 모자란 만큼') +
+    '<span class="cs ce" style="flex:' + Math.max(0, 100 - tot).toFixed(2) + '"></span></div>' +
+    '<ul class="clist">' +
+    '<li><i class="c0"></i>불씨 ' + f.fu + '점 × 0.35<b>+' + r1(p[0]) + '℃</b></li>' +
+    '<li><i class="c1"></i>터뜨림 ' + f.ou + '점 × 0.25<b>+' + r1(p[1]) + '℃</b></li>' +
+    '<li><i class="c2"></i>삼킴 ' + f.in + '점 × 0.25<b>+' + r1(p[2]) + '℃</b></li>' +
+    '<li><i class="c3"></i>다스림이 모자란 만큼 (100 − ' + f.ct + ') × 0.15<b>+' + r1(p[3]) + '℃</b></li>' +
+    '<li class="ct">합계(반올림)<b>' + res.temp + '℃</b></li></ul></div>';
+}
+/* 분노 버튼 — 네 버튼 막대(두 상황 합 0~6) + 가장 큰 버튼 설명 */
+function btnHTML(res) {
+  const rows = BUTTON_ORDER.map(k => {
+    const v = res.btn[k], on = res.top.indexOf(k) >= 0;
+    return '<div class="bar btn-b' + (on ? ' top' : '') + '" style="--bc:' + (on ? 'var(--accent)' : '#94a3b8') + '"><div class="bt"><span style="color:var(--fg);font-size:13.5px;font-weight:800">' +
+      BUTTONS[k].e + ' ' + BUTTONS[k].n + (on ? ' <em class="tb">가장 큰 버튼</em>' : '') + '</span><span><b>' + v + '</b> / 6</span></div><div class="tr"><i data-w="' + Math.round(v / 6 * 100) + '"></i></div></div>';
+  }).join('');
+  let note;
+  if (!res.top.length) note = '<p class="bn-n">여덟 상황 모두 「괜찮다」를 골랐어요. 눈에 띄는 분노 버튼이 없는, 아주 너그러운 쪽이에요.</p>';
+  else note = res.top.map(k => '<p class="bn-n"><b>' + BUTTONS[k].e + ' ' + BUTTONS[k].n + '</b> — ' + esc(BUTTONS[k].tip) + '</p>').join('');
+  const picks = '<ul class="picks">' + SCENES.map((c, i) => '<li class="h' + res.trig[i] + '"><span aria-hidden="true">' + SCALE4[res.trig[i]].e + '</span>' + esc(c.q) + '</li>').join('') + '</ul>';
+  return '<div class="bars">' + rows + '</div>' + note + picks;
+}
+function friendHTML(res, fr) {
+  if (!fr) return '';
+  const d = res.temp - fr.temp;
+  const line = d === 0 ? '두 사람 분노 온도가 똑같아요!' : '내가 친구보다 <b>' + Math.abs(d) + '℃ ' + (d < 0 ? '낮아요' : '높아요') + '</b>';
+  return '<div class="vs"><div class="vp"><small>친구</small><b>' + fr.temp + '℃</b><span>' + esc(TYPES[fr.type].n) + '</span></div><span class="vx">VS</span>' +
+    '<div class="vp me"><small>나</small><b>' + res.temp + '℃</b><span>' + esc(TYPES[res.type].n) + '</span></div><p class="vl">' + line + '</p></div>';
+}
+/* 온도계 그림 — 큰 숫자 옆 */
+function thermoSVG(res) {
+  const h = Math.max(4, Math.round(res.temp / 100 * 58));
+  return '<svg viewBox="0 0 30 90" class="thermo" aria-hidden="true"><rect x="9" y="4" width="12" height="66" rx="6" class="tb0"/>' +
+    '<rect x="12" y="' + (66 - h) + '" width="6" height="' + (h + 6) + '" rx="3" class="tf"/><circle cx="15" cy="76" r="11" class="tb0"/><circle cx="15" cy="76" r="8" class="tf"/></svg>';
+}
+const fillBars = html => html.replace(/<i data-w="(\d+)"><\/i>/g, (m, w) => '<i style="width:' + Math.max(2, +w) + '%"></i>');
+function showResult(res, opt) {
+  opt = opt || {};
+  S.res = res; S.resDate = opt.date || ymd(new Date());
+  showOnly('res');
+  const c = $('resCard');
+  c.style.setProperty('--agc', tempColor(res.lv));
+  $('rDate').textContent = fmtD(S.resDate);
+  $('rLvE').innerHTML = thermoSVG(res);
+  $('rBadge').textContent = res.level.e + ' ' + res.level.name;
+  $('rAge').textContent = res.temp;
+  $('rSum').textContent = res.level.sum;
+  $('rGap').innerHTML = friendHTML(res, opt.friend);
+  $('rMap').innerHTML = mapSVG(res, true);
+  const T = TYPES[res.type];
+  $('rTe').innerHTML = typeArt(res.type); $('rTn').textContent = T.n; $('rTd').textContent = T.d;
+  $('rCalc').innerHTML = calcHTML(res);
+  $('rBars').innerHTML = facetBars(res);
+  $('rBtn').innerHTML = btnHTML(res);
+  $('rGood').innerHTML = T.good.map(t => '<li>' + esc(t) + '</li>').join('');
+  $('rCare').innerHTML = T.care.map(t => '<li>' + esc(t) + '</li>').join('');
+  $('rTipH').textContent = T.n + '에게 권하는 연습';
+  const tips = T.tips.slice();
+  if (res.facet.fu >= 70) tips.push(FACET_TIP.fu);
+  if (res.facet.ct < 35) tips.push(FACET_TIP.ct);
+  $('rTips').innerHTML = tips.map(t => '<li>' + esc(t) + '</li>').join('');
+  /* 아주 뜨겁거나, 세게 터뜨리는데 다스림이 낮을 때만 도움 창구를 알린다 */
+  const help = $('rHelp');
+  if (res.temp >= 70 || (res.facet.ou >= 75 && res.facet.ct < 30)) {
+    help.className = 'help';
+    help.innerHTML = '<b>화 때문에 나나 가까운 사람이 힘들다면</b> 혼자 참기보다 이야기를 들어 줄 곳을 찾아보세요. 화를 다루는 법은 상담에서 연습으로 배울 수 있어요.' +
+      '<ul><li>정신건강 상담 <a href="tel:15770199">1577-0199</a> (24시간)</li><li>누군가 다칠 것 같은 위급한 순간에는 <a href="tel:112">112</a></li></ul>';
+  } else if (res.type === 'cooker' && res.facet.in >= 75) {
+    help.className = 'help soft';
+    help.innerHTML = '<b>참는 날이 오래 이어지면</b> 가슴 답답함·열감·두근거림처럼 몸으로 나타나기도 해요(흔히 「화병」이라고 부르는 상태). 이런 증상이 몇 주씩 이어지면 가까운 병원이나 상담 창구(<a href="tel:15770199">1577-0199</a>)에 이야기해 보세요.';
+  } else help.className = 'help hide';
+  /* 지난번과 비교 */
+  const cmp = $('rCmp'), p = opt.prev;
+  if (p && !opt.saved) {
+    const pr = makeSelf(p.f), d = res.temp - pr.temp;
+    cmp.innerHTML = '지난번(' + fmtD(p.d) + ') ' + pr.temp + '℃ · ' + esc(TYPES[pr.type].n) + ' → 오늘 ' + res.temp + '℃ · ' + esc(T.n) + ' · ' +
+      (d === 0 ? '그대로예요.' : d > 0 ? '<span class="up">' + d + '℃ 올랐어요.</span>' : '<span class="dn">' + (-d) + '℃ 내려갔어요.</span>');
+    cmp.classList.remove('hide');
+  } else cmp.classList.add('hide');
+  /* 막대·점은 다음 틀에서 채워야 움직임이 보인다 */
+  c.querySelectorAll('.tr i').forEach(i => { i.style.width = '0'; });
+  countUp($('rAge'), res.temp);
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    c.querySelectorAll('.tr i').forEach(i => { i.style.width = Math.max(2, +i.dataset.w) + '%'; });
+    const dot = c.querySelector('.mdot'); if (dot) dot.classList.add('in');
+  }));
+  renderHist();
+  window.scrollTo(0, 0);
+  AD.sync();
+}
+let cuT = 0;
+function countUp(el, to) {
+  cancelAnimationFrame(cuT);
+  if (window.matchMedia('(prefers-reduced-motion:reduce)').matches || window.__fast) { el.textContent = to; return; }
+  const t0 = performance.now(), dur = 1100;
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = Math.round(to * e);
+    if (k < 1) cuT = requestAnimationFrame(step);
+  };
+  cuT = requestAnimationFrame(step);
+}
+
+/* 칸 이름은 바깥 모서리에 — [오른쪽?, 아래?] */
+const POS = { volcano: [0, 0], bomb: [1, 0], lake: [0, 1], cooker: [1, 1] };
+/* 내 점이 칸 이름 쪽(위·아래 35% 안)에 찍히면 이름을 반대쪽 모서리로 옮긴다 */
+function labelBottom(k, res) {
+  const bottom = !!POS[k][1];
+  if (!res || res.type !== k) return bottom;
+  const y = res.facet.ou, top = POS[k][1] ? CUT : 100, bot = POS[k][1] ? 0 : CUT;
+  const r = (top - y) / (top - bot);
+  if (!bottom && r < 0.35) return true;
+  if (bottom && r > 0.65) return false;
+  return bottom;
+}
+const QNAME = { volcano: '🌋 화산', bomb: '💣 시한폭탄', lake: '🏞️ 호수', cooker: '🍲 압력밥솥' };
+/* 분노 지도 — 가로 삼킴, 세로 터뜨림, 네 칸 */
+function mapSVG(res, anim) {
+  const W = 320, H = 234, x0 = 32, y0 = 16, w = 270, h = 186;
+  const px = v => x0 + w * v / 100, py = v => y0 + h * (1 - v / 100);
+  const cx = px(CUT), cy = py(CUT);
+  const cell = (x, y, ww, hh, k) => '<rect x="' + x + '" y="' + y + '" width="' + ww + '" height="' + hh + '" class="mq ' + k + (res && res.type === k ? ' on' : '') + '"/>' +
+    '<text x="' + (POS[k][0] ? x + ww - 8 : x + 8) + '" y="' + (labelBottom(k, res) ? y + hh - 9 : y + 19) + '" text-anchor="' + (POS[k][0] ? 'end' : 'start') + '" class="mt' + (res && res.type === k ? ' on' : '') + '">' + QNAME[k] + '</text>';
+  let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="map" role="img" aria-label="' + (res ? '삼킴 ' + res.facet.in + '점, 터뜨림 ' + res.facet.ou + '점, ' + TYPES[res.type].n : '분노 지도') + '">' +
+    cell(x0, y0, cx - x0, cy - y0, 'volcano') + cell(cx, y0, x0 + w - cx, cy - y0, 'bomb') +
+    cell(x0, cy, cx - x0, y0 + h - cy, 'lake') + cell(cx, cy, x0 + w - cx, y0 + h - cy, 'cooker') +
+    '<line x1="' + x0 + '" y1="' + (y0 + h) + '" x2="' + (x0 + w) + '" y2="' + (y0 + h) + '" class="ax"/><line x1="' + x0 + '" y1="' + y0 + '" x2="' + x0 + '" y2="' + (y0 + h) + '" class="ax"/>' +
+    '<text x="' + (x0 + w) + '" y="' + (H - 6) + '" class="al" text-anchor="end">속으로 삼킴 →</text>' +
+    '<text x="12" y="' + (y0 + h) + '" class="al" transform="rotate(-90 12 ' + (y0 + h) + ')">밖으로 터뜨림 →</text>';
+  if (res) {
+    const X = px(res.facet.in), Y = py(res.facet.ou);
+    s += '<g class="mdot' + (anim ? '' : ' in') + '" style="--dx:' + (X - px(0)).toFixed(1) + 'px;--dy:' + (Y - py(0)).toFixed(1) + 'px">' +
+      '<circle cx="' + X.toFixed(1) + '" cy="' + Y.toFixed(1) + '" r="13" class="halo"/><circle cx="' + X.toFixed(1) + '" cy="' + Y.toFixed(1) + '" r="7.5" class="pt"/></g>';
+  }
+  return s + '</svg>';
+}
+
+/* ── 공유 ── 링크에는 네 갈래 점수와 상황 8개 답(0~3)만 싣는다(문장 문항별 답은 싣지 않는다)
+   메신저가 뒤에 붙이는 ?fbclid=·&utm_·마침표가 있어도 열리게 끝은 $ 대신 (?!\d) */
+function resultHash(res) { return '#r=' + res.f.slice(0, 4).join('.') + '.' + res.trig.join(''); }
+function parseHash(h) {
+  const m = /^#r=(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.([0-3]{8})(?!\d)/.exec(h || '');
+  if (!m) return null;
+  const f = m.slice(1, 5).map(Number);
+  if (f.some(v => v > 100)) return null;
+  return makeSelf(f.concat(m[5].split('').map(Number)));
+}
+function resultText(res) {
+  const T = TYPES[res.type];
+  return '🔥 분노 조절 테스트 결과\n' +
+    '내 분노 온도는 ' + res.temp + '℃ · ' + res.level.name + '\n' +
+    T.e + ' ' + T.n + ' — 터뜨림 ' + res.facet.ou + ' · 삼킴 ' + res.facet.in + '\n' +
+    FACET_ORDER.map(k => FACETS[k].n + ' ' + res.facet[k]).join(' · ') + '\n' +
+    (res.top.length ? '가장 큰 분노 버튼: ' + res.top.map(k => BUTTONS[k].n).join(', ') + '\n' : '') +
+    '너는 몇 도? 👉 ' + baseUrl() + resultHash(res);
+}
+function initShare() {
+  $('copyLink').addEventListener('click', () => { if (S.res) copyText(baseUrl() + resultHash(S.res), '결과 링크를 복사했어요. 친구가 열고 테스트하면 두 사람 온도를 견줘 줘요.'); });
+  $('copyText').addEventListener('click', () => { if (S.res) copyText(resultText(S.res), '결과 글을 복사했어요.'); });
+  $('saveImg').addEventListener('click', saveImage);
+  $('again').addEventListener('click', () => { showOnly('start'); window.scrollTo(0, 0); });
+  $('doneX').addEventListener('click', () => DONE.hide());
+  $('fGo').addEventListener('click', () => { history.pushState(null, '', baseUrl()); showOnly('start'); $('startCard').scrollIntoView({ block: 'start' }); });
+}
+/* 친구가 보낸 결과 — 내가 테스트를 마치면 두 사람 온도를 나란히 보여 준다 */
+function showFriend(res) {
+  S.friend = res;
+  showOnly('friend');
+  const T = TYPES[res.type];
+  $('fBody').innerHTML =
+    '<div class="big" style="--agc:' + tempColor(res.lv) + '"><span class="be" aria-hidden="true">' + thermoSVG(res) + '</span><span class="bn"><b>' + res.temp + '</b>℃</span><span class="badge">' + res.level.e + ' ' + res.level.name + '</span></div>' +
+    '<div class="mapw">' + mapSVG(res, false) + '</div>' +
+    '<div class="type"><div class="te">' + typeArt(res.type) + '</div><div><h3>' + T.n + '</h3><p>' + esc(T.d) + '</p></div></div>' +
+    '<h3>네 갈래</h3><div class="bars">' + fillBars(facetBars(res)) + '</div>' +
+    '<p class="lsum" style="margin-top:14px">친구의 분노 온도는 <b>' + res.temp + '℃</b>예요. 나도 해 보면 <b>두 사람 온도와 분노 버튼</b>을 나란히 견줘 드려요.</p>';
+}
+
+/* ── 지난 결과(이 기기에만) ── */
+function hist() {
+  const h = store('hist');
+  return Array.isArray(h) ? h.filter(r => r && Array.isArray(r.f) && r.f.length === 12 && r.f.every(v => typeof v === 'number' && v >= 0) &&
+    r.f.slice(0, 4).every(v => v <= 100) && r.f.slice(4).every(v => v <= 3)) : [];
+}
+function addHist(r) { const h = hist(); h.push(r); store('hist', h.slice(-20)); }
+function renderHist() {
+  const h = hist(), body = $('histBody');
+  $('histClear').classList.toggle('hide', !h.length);
+  if (!h.length) {
+    body.innerHTML = '<p class="muted small" style="margin:0">테스트를 마치면 날짜별 분노 온도가 이 기기에 남아, 다음에 했을 때 얼마나 달라졌는지 비교해 줍니다.</p>';
+    return;
+  }
+  body.innerHTML = '<ul class="hist">' + h.slice(-6).reverse().map(r => {
+    const res = makeSelf(r.f);
+    return '<li><span class="hd">' + fmtD(r.d).replace(/^\d{4}\. /, '') + '</span><span class="he" aria-hidden="true">' + TYPES[res.type].e +
+      '</span><span class="hb"><i style="width:' + Math.max(3, res.temp) + '%;background:' + tempColor(res.lv) + '"></i></span><span class="hs">' + res.temp + '℃</span></li>';
+  }).join('') + '</ul><p class="muted small" style="margin:8px 0 0">그날의 분노 온도와 유형이에요. 최근 6번까지 보여 줍니다.</p>';
+}
+function initHist() {
+  $('histClear').addEventListener('click', () => {
+    if (!confirm('이 기기에 남은 지난 결과를 모두 지울까요?')) return;
+    store('hist', []); renderHist(); showLast(); toast('지난 결과를 지웠어요.');
+  });
+  renderHist();
+}
+
+/* 화면 고르기 */
+function showOnly(which) {
+  $('friendCard').classList.toggle('hide', which !== 'friend');
+  $('startCard').classList.toggle('hide', which !== 'start' && which !== 'friend');
+  $('qCard').classList.toggle('hide', which !== 'q');
+  $('resCard').classList.toggle('hide', which !== 'res');
+  if (which !== 'res') DONE.hide();
+  if (which === 'start') showLast();
+  AD.sync();
+}
+
+/* ════════════════════════════════════════════════════════════
+   결과 그림 (1080×1350 PNG) — 인스타·카톡 프로필에 올리기 좋은 세로 4:5
+   글꼴은 기기 글꼴(맑은 고딕·애플 SD 고딕)로 그린다. 그림 안에 주소는 넣지 않는다
+   ════════════════════════════════════════════════════════════ */
+const FONT = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
+const EMOJI = '"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
+function rr(g, x, y, w, h, r) {
+  g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+}
+const Q_FILL = { volcano: '#fee2e2', bomb: '#ffe4e6', lake: '#cffafe', cooker: '#fef3c7' };
+const Q_ON = { volcano: '#dc2626', bomb: '#9f1239', lake: '#0e7490', cooker: '#b45309' };
+/* 분노 지도 — 화면 SVG 와 같은 배치(가로 삼킴, 세로 터뜨림) */
+function drawMap(g, X, Y, W, H, res) {
+  const cx = X + W * CUT / 100, cy = Y + H * (1 - CUT / 100);
+  const cells = [['volcano', X, Y, cx - X, cy - Y], ['bomb', cx, Y, X + W - cx, cy - Y],
+    ['lake', X, cy, cx - X, Y + H - cy], ['cooker', cx, cy, X + W - cx, Y + H - cy]].map(c => c.concat(QNAME[c[0]].replace(/^\S+ /, '')));
+  cells.forEach(([k, x, y, w, h, t]) => {
+    g.fillStyle = Q_FILL[k]; g.fillRect(x, y, w, h);
+    if (res.type === k) { g.strokeStyle = Q_ON[k]; g.lineWidth = 6; g.strokeRect(x + 3, y + 3, w - 6, h - 6); }
+    g.fillStyle = res.type === k ? Q_ON[k] : '#8f95a8'; g.textAlign = POS[k][0] ? 'right' : 'left';
+    let fs = res.type === k ? 28 : 24;
+    do { g.font = '800 ' + fs + 'px ' + FONT; fs--; } while (g.measureText(t).width > w - 28 && fs > 14);
+    g.fillText(t, POS[k][0] ? x + w - 16 : x + 16, labelBottom(k, res) ? y + h - 18 : y + 40);
+  });
+  g.strokeStyle = '#334155'; g.lineWidth = 4;
+  g.beginPath(); g.moveTo(X, Y); g.lineTo(X, Y + H); g.lineTo(X + W, Y + H); g.stroke();
+  g.fillStyle = '#64748b'; g.font = '700 22px ' + FONT; g.textAlign = 'right';
+  g.fillText('속으로 삼킴 →', X + W, Y + H + 34);
+  g.save(); g.translate(X - 16, Y + H); g.rotate(-Math.PI / 2); g.textAlign = 'left'; g.fillText('밖으로 터뜨림 →', 0, 0); g.restore();
+  const px = X + W * res.facet.in / 100, py = Y + H * (1 - res.facet.ou / 100);
+  g.fillStyle = 'rgba(220,38,38,.22)'; g.beginPath(); g.arc(px, py, 30, 0, 7); g.fill();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(px, py, 18, 0, 7); g.fill();
+  g.fillStyle = Q_ON[res.type]; g.beginPath(); g.arc(px, py, 13, 0, 7); g.fill();
+  g.textAlign = 'left';
+}
+/* 온도계 — 결과 그림 왼쪽 */
+function drawThermo(g, x, y, h, res, col) {
+  const w = 44, bulb = 40;
+  g.fillStyle = '#f1f5f9'; rr(g, x, y, w, h, w / 2); g.fill();
+  g.beginPath(); g.arc(x + w / 2, y + h + bulb * 0.55, bulb, 0, 7); g.fill();
+  const fh = Math.max(10, (h - 16) * res.temp / 100);
+  g.fillStyle = col; rr(g, x + 10, y + h - fh, w - 20, fh + 20, (w - 20) / 2); g.fill();
+  g.beginPath(); g.arc(x + w / 2, y + h + bulb * 0.55, bulb - 9, 0, 7); g.fill();
+  g.strokeStyle = '#cbd5e1'; g.lineWidth = 3;
+  for (let i = 1; i < 5; i++) { const ty = y + 8 + (h - 16) * i / 5; g.beginPath(); g.moveTo(x + w + 6, ty); g.lineTo(x + w + 18, ty); g.stroke(); }
+}
+function drawResult(res, date) {
+  const W = 1080, H = 1350, cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const g = cv.getContext('2d');
+  const col = TEMP_HEX[res.lv], T = TYPES[res.type];
+  /* 바탕 */
+  const bg = g.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, '#fee2e2'); bg.addColorStop(1, '#ffedd5');
+  g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#fff'; rr(g, 60, 60, W - 120, H - 120, 44); g.fill();
+  g.strokeStyle = '#fbd5d5'; g.lineWidth = 3; g.stroke();
+
+  g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+  g.fillStyle = '#b91c1c'; g.font = '800 34px ' + FONT;
+  g.fillText('🔥 분노 조절 테스트', 120, 150);
+  g.fillStyle = '#7a8094'; g.font = '700 28px ' + FONT; g.textAlign = 'right';
+  g.fillText(fmtD(date), W - 120, 150);
+  g.textAlign = 'left';
+
+  /* 온도 */
+  g.fillStyle = '#fff7f5'; rr(g, 120, 190, W - 240, 270, 30); g.fill();
+  drawThermo(g, 160, 214, 170, res, col);
+  if (ART_IMG[res.type]) g.drawImage(ART_IMG[res.type], 740, 215, 200, 200);
+  g.fillStyle = '#7a8094'; g.font = '800 30px ' + FONT; g.fillText('내 분노 온도는', 270, 258);
+  g.fillStyle = col; g.font = '900 150px ' + FONT;
+  const an = String(res.temp); g.fillText(an, 266, 392);
+  const aw = g.measureText(an).width;
+  g.fillStyle = '#22202a'; g.font = '900 60px ' + FONT; g.fillText('℃', 276 + aw, 392);
+  g.font = '800 30px ' + FONT;
+  const bt = res.level.name, btw = g.measureText(bt).width + 44;
+  g.fillStyle = col; rr(g, 270, 410, btw, 46, 23); g.fill();
+  g.fillStyle = '#fff'; g.fillText(bt, 292, 444);
+
+  /* 유형 */
+  g.fillStyle = '#7a8094'; g.font = '800 28px ' + FONT; g.fillText('나의 유형', 120, 530);
+  g.fillStyle = T.c; g.font = '900 54px ' + FONT; g.fillText(T.n, 260, 534);
+
+  /* 지도 */
+  drawMap(g, 170, 580, 520, 300, res);
+  g.fillStyle = '#22202a'; g.font = '900 30px ' + FONT;
+  g.fillText('터뜨림', 740, 640); g.fillStyle = F_HEX.ou; g.font = '900 64px ' + FONT; g.fillText(res.facet.ou + '', 740, 710);
+  g.fillStyle = '#22202a'; g.font = '900 30px ' + FONT;
+  g.fillText('삼킴', 740, 790); g.fillStyle = F_HEX.in; g.font = '900 64px ' + FONT; g.fillText(res.facet.in + '', 740, 860);
+
+  /* 네 갈래 막대 */
+  FACET_ORDER.forEach((k, i) => {
+    const y = 950 + i * 54, v = res.facet[k];
+    g.fillStyle = '#22202a'; g.font = '800 28px ' + FONT; g.textAlign = 'left';
+    g.fillText(FACETS[k].n, 120, y + 22);
+    g.fillStyle = '#eef0f5'; rr(g, 300, y, W - 300 - 220, 26, 13); g.fill();
+    g.fillStyle = F_HEX[k]; rr(g, 300, y, Math.max(26, (W - 300 - 220) * v / 100), 26, 13); g.fill();
+    g.fillStyle = '#22202a'; g.textAlign = 'right'; g.fillText(v + '점', W - 120, y + 23); g.textAlign = 'left';
+  });
+
+  /* 가장 큰 분노 버튼 */
+  const ty = 1190;
+  g.fillStyle = '#fff1f2'; rr(g, 120, ty, W - 240, 64, 32); g.fill();
+  g.fillStyle = '#9f1239'; g.font = '800 28px ' + FONT;
+  let bt2 = res.top.length ? '가장 큰 분노 버튼 · ' + res.top.map(k => BUTTONS[k].n).join(' · ') : '눈에 띄는 분노 버튼 없음';
+  let fs = 28;
+  while (g.measureText(bt2).width > W - 300 && fs > 18) { fs--; g.font = '800 ' + fs + 'px ' + FONT; }
+  g.textAlign = 'center'; g.fillText(bt2, W / 2, ty + 42);
+
+  /* 아래 */
+  g.fillStyle = '#7a8094'; g.font = '700 24px ' + FONT; g.textAlign = 'center';
+  g.fillText('재미로 보는 참고용이며 의학적·심리학적 진단이 아닙니다', W / 2, 1290);
+  return cv;
+}
+async function saveImage() {
+  if (!S.res) return;
+  try {
+    const cv = drawResult(S.res, S.resDate);
+    const blob = await canvasBlob(cv, 'image/png');
+    const name = 'anger_test_' + S.resDate.replace(/-/g, '') + '.png';
+    window.__lastFile = { name, size: blob.size };
+    download(blob, name);
+    DONE.show('결과 그림(' + name + ')을 저장했어요.', [
+      '휴대폰은 <b>다운로드</b> 또는 <b>파일</b> 앱에서 찾을 수 있어요. 사진첩에 넣으려면 그림을 열어 「이미지 저장」을 누르세요.',
+      '친구에게 결과 링크를 보내면, 친구가 테스트를 마쳤을 때 두 사람 분노 온도와 유형을 나란히 보여 줘요. 문장 문항별 답은 보내지 않아요.'
+    ]);
+  } catch (e) {
+    toast('그림을 만들지 못했어요. 결과 글 복사를 써 주세요.', 4200);
+  }
+}
+
+/* ════════════════════════════════════════════════════════════
+   유형 캐릭터 그림 (SVG) — 화면에는 그대로, 결과 그림(캔버스)에는 Image 로 바꿔 그린다
+   이모지는 기기마다 모양이 달라 캐릭터는 도형으로만 그린다
+   ════════════════════════════════════════════════════════════ */
+const ART = {
+  /* 바로 터지는 화산형 — 갈색 산, 꼭대기 용암, 찡그린 눈썹과 벌린 입, 튀는 불똥 */
+  volcano: '<path d="M10 92 L36 34 h28 L90 92z" fill="url(#av)"/>' +
+    '<path d="M36 34 q6 8 10 2 q4 8 8 0 q4 8 10 -2 l-4 -8 h-20z" fill="#f97316"/>' +
+    '<path d="M40 26 q-4 -10 2 -16 M50 24 q0 -12 0 -18 M60 26 q4 -10 -2 -16" stroke="#fb923c" stroke-width="4" stroke-linecap="round" fill="none"/>' +
+    '<circle cx="28" cy="14" r="3.2" fill="#facc15"/><circle cx="74" cy="12" r="3.6" fill="#facc15"/><circle cx="84" cy="26" r="2.4" fill="#fb923c"/>' +
+    '<path d="M33 54 l12 5 M67 54 l-12 5" stroke="#3b0a0a" stroke-width="3.4" stroke-linecap="round"/>' +
+    '<circle cx="40" cy="62" r="4" fill="#3b0a0a"/><circle cx="60" cy="62" r="4" fill="#3b0a0a"/>' +
+    '<path d="M41 78 q9 -9 18 0 q-9 4 -18 0z" fill="#3b0a0a"/>' +
+    '<circle cx="30" cy="72" r="4" fill="#f87171" opacity=".7"/><circle cx="70" cy="72" r="4" fill="#f87171" opacity=".7"/>' +
+    '<defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#7c2d12"/></linearGradient></defs>',
+  /* 꾹 참는 압력밥솥형 — 주황 솥, 뚜껑 위 추에서 새는 김, 꾹 다문 입과 감은 눈 */
+  cooker: '<path d="M46 14 h8 v8 h-8z" fill="#78350f"/>' +
+    '<path d="M50 12 q-6 -6 0 -10 M58 14 q6 -6 2 -12" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round" fill="none"/>' +
+    '<path d="M18 34 q32 -18 64 0 z" fill="#92400e"/><rect x="14" y="32" width="72" height="7" rx="3.5" fill="#78350f"/>' +
+    '<path d="M6 36 h10 M84 36 h10" stroke="#78350f" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M18 39 h64 v36 a14 14 0 0 1 -14 14 h-36 a14 14 0 0 1 -14 -14z" fill="url(#ac)"/>' +
+    '<path d="M32 58 q5 -4 10 0 M58 58 q5 -4 10 0" stroke="#451a03" stroke-width="3.2" stroke-linecap="round" fill="none"/>' +
+    '<path d="M42 72 h16" stroke="#451a03" stroke-width="3.4" stroke-linecap="round"/>' +
+    '<circle cx="27" cy="68" r="4" fill="#f87171" opacity=".55"/><circle cx="73" cy="68" r="4" fill="#f87171" opacity=".55"/>' +
+    '<path d="M74 48 q3 5 0 7 q-3 -2 0 -7z" fill="#7dd3fc"/>' +
+    '<defs><linearGradient id="ac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>',
+  /* 참다 터지는 시한폭탄형 — 둥근 검붉은 몸, 타들어 가는 심지, 억지웃음, 식은땀 */
+  bomb: '<path d="M60 24 q8 -14 20 -10" stroke="#78350f" stroke-width="3.4" fill="none" stroke-linecap="round"/>' +
+    '<path d="M80 14 l3 -7 2 7 7 -2 -6 5 6 4 -7 0 -2 7 -2 -7 -7 2 5 -5 -5 -4z" fill="#facc15"/>' +
+    '<rect x="52" y="20" width="14" height="10" rx="3" fill="#475569" transform="rotate(20 59 25)"/>' +
+    '<circle cx="46" cy="60" r="32" fill="url(#ab)"/>' +
+    '<ellipse cx="34" cy="44" rx="7" ry="4.5" fill="#fff" opacity=".22" transform="rotate(-30 34 44)"/>' +
+    '<circle cx="36" cy="58" r="4" fill="#fff"/><circle cx="56" cy="58" r="4" fill="#fff"/>' +
+    '<circle cx="36.6" cy="58.6" r="2.2" fill="#1e1b2e"/><circle cx="56.6" cy="58.6" r="2.2" fill="#1e1b2e"/>' +
+    '<path d="M30 50 l10 3 M62 50 l-10 3" stroke="#fda4af" stroke-width="2.8" stroke-linecap="round"/>' +
+    '<path d="M35 74 q5 -4 11 0 q5 4 11 0" stroke="#fda4af" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+    '<path d="M74 50 q4 6 0 9 q-4 -3 0 -9z" fill="#7dd3fc"/>' +
+    '<defs><radialGradient id="ab" cx=".38" cy=".35" r=".8"><stop offset="0" stop-color="#9f1239"/><stop offset="1" stop-color="#3b0716"/></radialGradient></defs>',
+  /* 잔잔한 호수형 — 물방울 얼굴, 편안히 감은 눈과 미소, 아래 물결 */
+  lake: '<path d="M50 8 C36 30 22 44 22 60 a28 28 0 0 0 56 0 C78 44 64 30 50 8z" fill="url(#al)"/>' +
+    '<ellipse cx="38" cy="44" rx="5" ry="8" fill="#fff" opacity=".5" transform="rotate(25 38 44)"/>' +
+    '<path d="M36 60 q5 4 10 0 M54 60 q5 4 10 0" stroke="#083344" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+    '<path d="M42 72 q8 6 16 0" stroke="#083344" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+    '<circle cx="32" cy="68" r="4" fill="#f9a8d4" opacity=".75"/><circle cx="68" cy="68" r="4" fill="#f9a8d4" opacity=".75"/>' +
+    '<path d="M6 94 q8 -5 16 0 t16 0 M62 94 q8 -5 16 0 t16 0" stroke="#22d3ee" stroke-width="2.8" fill="none" stroke-linecap="round"/>' +
+    '<defs><linearGradient id="al" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5f3fc"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>'
+};
+function typeArt(k) {
+  return '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + TYPES[k].n + ' 캐릭터">' + ART[k] + '</svg>';
+}
+/* 결과 그림(캔버스)용 — SVG 를 Image 로 미리 읽어 둔다 */
+const ART_IMG = {};
+function preloadArt() {
+  TYPE_ORDER.forEach(k => {
+    const im = new Image();
+    im.onload = () => { ART_IMG[k] = im; };
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">' + ART[k] + '</svg>');
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   인앱 브라우저 (네이버·카카오톡 앱 안에서 열었을 때)
+
+   앱 안 화면은 OS 가 주는 WebView 인데 내려받기 기능이 없다. blob: 주소를 넘기면
+   아무 일도 일어나지 않고 끝난다(카카오 공식 안내: a[download] 는 안드로이드만,
+   iOS 는 data: 주소 방식). 서버가 없는 도구라 응답 헤더로 내려줄 수도 없다.
+     ① 저장은 blob: 대신 data: 주소로 시도한다
+     ② 시작하기 전에 창을 띄워 브라우저를 옮기게 한다 — 다 쓰고 나서 옮기면
+        내용을 다시 써야 한다(내용은 그 탭에만 보관)
+     ③ 아이폰은 사파리를 강제로 열 수 없어 주소 복사 + 메뉴 안내로 간다
+   ════════════════════════════════════════════════════════════ */
+const UA = navigator.userAgent || '';
+const IA = {
+  naver: /NAVER\(inapp/i.test(UA),
+  kakao: /KAKAOTALK/i.test(UA),
+  line: /\bLine\//i.test(UA),
+  ios: /iPhone|iPad|iPod/i.test(UA),
+  android: /Android/i.test(UA)
+};
+IA.on = IA.naver || IA.kakao || IA.line ||
+  /Instagram|FBAN|FBAV|FB_IAB|DaumApps|everytimeApp|band\/|KAKAOSTORY/i.test(UA) ||
+  (IA.android && /;\s*wv\)/i.test(UA));   /* 안드로이드 WebView 표시 */
+
+/* 다른 브라우저로 넘기기. 앱마다 길이 달라 순서대로 고른다 */
+function externalUrl() {
+  const url = location.href;
+  if (IA.kakao) return 'kakaotalk://web/openExternal?url=' + encodeURIComponent(url);
+  if (IA.line) return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'openExternalBrowser=1';
+  /* 안드로이드는 크롬을 직접 연다. 크롬이 없으면 fallback 주소로 되돌아온다 */
+  if (IA.android) return 'intent://' + url.replace(/^https?:\/\//i, '') +
+    '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+  return '';          /* 아이폰은 사파리를 강제로 열 수 없다 */
+}
+function copyAddr(guide) {
+  const url = location.href;
+  const done = () => toast(guide ? '주소를 복사했습니다. 사파리를 열고 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.' : '주소를 복사했습니다.', 5200);
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done, () => fallbackCopy(url, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(url, done);
+}
+function fallbackCopy(text, done) {
+  const t = document.createElement('textarea');
+  t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;left:-9999px;top:0';
+  document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length);
+  try { document.execCommand('copy'); done(); } catch (e) { toast('주소를 길게 눌러 복사해 주세요.', 4200); }
+  t.remove();
+}
+/* 앱 안에서는 blob: 이 통하지 않아 data: 주소로 바꿔 넘긴다.
+   data: 는 문자열이라 너무 크면 앱이 통째로 거부한다 — 상한을 둔다 */
+function downloadInApp(blob, name) {
+  const how = () => '위쪽 「' + $('iaGo').textContent + '」를 눌러 주세요.';
+  if (blob.size > 10 * 1024 * 1024) { toast('앱 안에서는 10MB가 넘는 파일을 저장할 수 없습니다. ' + how(), 5600); return; }
+  const go = href => {
+    const a = document.createElement('a');
+    a.href = href; a.download = name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+  const fr = new FileReader();
+  fr.onload = () => { try { go(fr.result); } catch (e) { /* 안내로 넘어간다 */ } };
+  fr.onerror = () => toast('앱 안에서는 저장이 막혀 있습니다. ' + how(), 5200);
+  fr.readAsDataURL(blob);
+}
+/* 앱 안에서 열렸으면 작성을 막고 창을 띄운다.
+   띠만 띄워 두면 다 채운 뒤에야 저장이 안 되는 걸 알게 되는데,
+   입력은 그 탭에만 있어서 브라우저를 옮기는 순간 처음부터 다시 써야 한다 */
+function initInApp() {
+  if (!IA.on) return;
+  const app = IA.naver ? '네이버 앱' : IA.kakao ? '카카오톡' : IA.line ? '라인' : '앱';
+  const copyOnly = IA.ios && !IA.kakao && !IA.line;   /* 아이폰은 사파리를 강제로 열 수 없다 */
+  /* 카카오·라인은 앱의 자체 통로(kakaotalk:// · openExternalBrowser)로 기본 브라우저가 열린다.
+     크롬을 콕 집어 여는 것은 안드로이드 intent:// 뿐이라 단추 문구와 순서를 나눈다 */
+  const chromeIntent = IA.android && !IA.kakao && !IA.line;
+
+  document.body.classList.add('inapp');
+  $('iaMsg').textContent = app + ' 안에서는 결과 그림 저장이 안 될 수 있어요.';
+  $('doneInapp').classList.remove('hide');
+
+  $('iaDesc').innerHTML = '<b>' + app + '</b> 안에서 열렸습니다. 테스트와 결과 링크 복사는 그대로 되지만, ' +
+    '<b>결과 그림 저장이 되지 않을 수 있고</b> 지난 결과 기록도 이 앱 안에만 남습니다.';
+  const steps = copyOnly
+    ? ['아래 <b>주소 복사</b>를 누르세요.',
+       '오른쪽 아래 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르거나, <b>사파리</b> 주소창에 붙여 넣으세요.']
+    : chromeIntent
+      ? ['아래 <b>크롬에서 열기</b>를 누르세요.',
+         '크롬이 없으면 오른쪽 위 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.']
+      : ['아래 <b>다른 브라우저로 열기</b>를 누르세요.',
+         '열리지 않으면 ' + (IA.ios ? '화면의' : '오른쪽 위') + ' <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.'];
+  $('iaSteps').innerHTML = steps.map(s => '<li>' + s + '</li>').join('');
+  const label = copyOnly ? '주소 복사' : chromeIntent ? '크롬에서 열기' : '다른 브라우저로 열기';
+  $('iaGo').textContent = label;
+  $('iaGo2').textContent = label;
+  $('doneGo').textContent = label;
+  $('iaSub').textContent = copyOnly
+    ? '사파리에 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.'
+    : '테스트와 결과 링크 복사는 그대로 돼요. 그림을 저장하려면 브라우저를 옮겨 주세요.';
+
+  /* 윗머리 띠를 ✕ 로 닫았으면 새로 고쳐도 띠는 다시 띄우지 않는다 */
+  let hidden = false;
+  try { hidden = sessionStorage.getItem('anger_test.iahide') === '1'; } catch (e) { /* 무시 */ }
+  if (hidden) document.body.classList.remove('inapp');
+  /* 테스트는 앱 안에서도 된다 — 막는 창은 띄우지 않고, 그림 저장은 data: 주소로 돌려 받는다(downloadInApp) */
+}
+/* 창이 떠 있는 동안에는 뒤쪽 입력칸을 아예 만지지 못하게 한다 */
+function lockInApp(on) {
+  document.body.classList.toggle('ia-lock', on);
+  const w = document.querySelector('.wrap');
+  if (on) w.setAttribute('inert', ''); else w.removeAttribute('inert');
+  if (!on) $('iaModal').blur();
+}
+/* 아이폰에서 주소를 복사했으면 창 안에서 바로 알려 준다 — 토스트는 창 위에 잠깐 떴다 사라진다 */
+function iaCopied() {
+  $('iaDesc').innerHTML = '주소를 <b>복사했습니다.</b> 이제 <b>사파리</b>를 열고 주소창에 붙여 넣으세요.';
+  $('iaSteps').innerHTML = '<li>홈 화면에서 <b>사파리</b>를 엽니다.</li>' +
+    '<li>주소창을 길게 눌러 <b>붙여넣기</b> 하세요.</li>' +
+    '<li>또는 이 화면 오른쪽 아래 <b>메뉴</b> → 「다른 브라우저로 열기」.</li>';
+}
+
+/* ════════════════════════════════════════════════════════════
+   광고 (카카오 애드핏) — 자리는 여기 한 곳에서만 만든다
+   · 한 화면 3곳 (애드핏 운영정책: 한 페이지 4개 초과 게재 금지 · 본문 320×100 은 두지 않는다)
+     모바일 ① 맨 위 320×50 ② 저장 완료 카드 300×250 ③ 하단 오버형 320×50
+     PC     ① 맨 위 320×50 ② 옆 칸 맨 위(지난 결과 위) 320×50 ③ 저장 완료 카드 300×250
+   · ins 는 자리마다 미리 만들어 두고 ba.min.js 는 맨 끝에 한 번만 부른다 —
+     애드핏 로더는 자기가 뜰 때 있는 ins 만 읽어서, 뒤늦게 넣은 ins 는 빈 채로 남는다
+   · 시작·문항·결과 카드가 화면에 있는 동안, 앱 안 안내 창을 띄운 동안에는 오버형을 내려 둔다
+     (핵심 행동 중 광고 노출 금지 · 단추 옆 오클릭 방지)
+   · 저장 완료 광고는 창으로 덮지 않고 본문에 카드로 펼친다(「콘텐츠를 덮거나 가리는 영역에 광고 배치 금지」)
+   · 앱 안에서 막는 창이 떠 있으면 오버형을 올리지 않는다
+   ※ 단위 ID 는 애드핏에서 크기별로 따로 발급받아 아래 units 에만 적으면 된다.
+     DAN-XXXX… 로 남아 있는 자리는 점선 자리표시자만 그리고 요청은 보내지 않는다.
+     같은 ID 를 한 화면에 함께 뜨는 두 자리에 쓰면 두 번 노출되어 정책 위반이다. */
+const AD = {
+  /* 애드핏 배너 크기는 160×600 · 250×250 · 300×250 · 320×100 · 320×50 · 728×90 뿐인데,
+     이 도구는 그중 휴대폰에서도 들어가는 320×50 · 300×250 만 쓴다 */
+  units: {
+    /* 애드핏에서 단위를 받으면 여기 네 곳만 바꾼다 — DAN-XXXX… 로 남은 자리는 점선 자리표시자만 그린다 */
+    top:     { id: 'DAN-sbt14LY4MZFAz6wD', w: 320, h: 50 },   /* 맨 위 · 모바일과 PC 크기가 같아 하나로 겸한다 */
+    side_pc: { id: 'DAN-WhChiqeW6GdmW0BX', w: 320, h: 50 },   /* PC 옆 칸 맨 위(지난 결과 위) */
+    done:    { id: 'DAN-hYSAbPDEQ9EXjgbg', w: 300, h: 250 },  /* 저장 완료 카드 */
+    anchor:  { id: 'DAN-siMNa5hl1t6VIH20', w: 320, h: 50 }    /* 모바일 하단 오버형 */
+  },
+
+  iframeOk: true,   /* iframe 안에서도 띄운다(다른 도구들과 같게). 끄려면 false */
+  popup: true,      /* 저장 완료 카드 */
+  overlay: true,    /* 하단 오버형 */
+  init() {
+    if (this.started) return;
+    this.started = true;
+    this.off = window.top !== window.self && !this.iframeOk;
+    this.pc = window.matchMedia('(min-width:980px)').matches;
+    if (this.off) { document.body.classList.add('no-ad'); return; }  /* 빈 자리가 남지 않게 접는다 */
+    this.put($('ad-top'), 'top');
+    if (this.pc) this.put($('ad-side'), 'side_pc');
+    /* 숨어 있는 자리(하단 오버형·저장 완료 카드)는 화면에 나온 다음에 부른다 —
+       안 보이는 동안 부르면 보는 사람 없이 노출만 잡히고, 애드핏도 「노출수를 인위적으로 늘리는 수단」을 금지한다 */
+    this.load();
+  },
+  /* 자리에 ins 를 만들어 둔다. 단위 ID 를 아직 안 넣었으면 점선 자리만 그리고 요청은 보내지 않는다.
+     높이는 min-height 로 — 내려온 광고가 적어 놓은 높이보다 길어도 잘리지 않게 */
+  put(box, key, preload) {
+    const u = this.units[key];
+    if (!box || !u || box.dataset.ad) return;
+    if (document.querySelectorAll('ins.kakao_ad_area').length >= 4) return;
+    box.dataset.ad = key;
+    box.style.width = u.w + 'px';
+    if (/XXXX/.test(u.id)) { box.style.height = u.h + 'px'; box.innerHTML = '<div class="ad-ph">광고 ' + u.w + ' × ' + u.h + '</div>'; return; }
+    box.style.minHeight = u.h + 'px';
+    /* 광고가 안 내려오면 빈 칸이 남는다 — 공식 콜백으로 접는다. 단위가 여럿이면 이름이 서로 달라야 한다 */
+    const fail = 'adNone_' + key;
+    window[fail] = () => {
+      box.classList.add('ad-none');
+      if (key === 'anchor') { this.closed = true; this.sync(); }
+      if (key === 'done') { const w = $('doneAd'); if (w) w.classList.add('ad-none'); }
+    };
+    const ins = document.createElement('ins');
+    ins.className = 'kakao_ad_area'; ins.style.display = 'none';
+    ins.setAttribute('data-ad-unit', u.id);
+    ins.setAttribute('data-ad-width', String(u.w));
+    ins.setAttribute('data-ad-height', String(u.h));
+    ins.setAttribute('data-ad-onfail', fail);
+    /* preload 를 켜면 애드핏이 「보이는 자리인가」 검사를 건너뛰고 0.7초마다 도는
+       preload 차례에 그려 넣는다 — 방금 펼친 자리를 바로 채우려고 쓴다 */
+    if (preload) ins.setAttribute('data-ad-preload', 'Y');
+    box.appendChild(ins);
+    this.need = true;
+  },
+  /* 숨어 있던 자리를 화면에 내놓은 뒤에 부른다. 기다리지 않게 render 도 한 번 찔러 준다 */
+  show(box, key) {
+    if (this.off || !this.started || !box || box.dataset.ad) return;
+    this.put(box, key, true);
+    this.load();
+    try {
+      const ins = box.querySelector('ins');
+      if (ins && window.adfit && typeof window.adfit.render === 'function') window.adfit.render(ins);
+    } catch (e) { /* 안 되면 0.7초 뒤 preload 차례가 채운다 */ }
+  },
+  load() {
+    if (!this.need || this.loaded) return;
+    this.loaded = true;
+    const s = document.createElement('script');
+    s.type = 'text/javascript'; s.async = true;
+    s.src = 'https://t1.kakaocdn.net/kas/static/ba.min.js';
+    document.body.appendChild(s);
+  },
+  onScreen(el) {
+    if (!el || el.classList.contains('hide')) return false;
+    const r = el.getBoundingClientRect();
+    return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
+  },
+  /* 하단 오버형 — 아래쪽 안내 글(분노 설명·네 유형·계산법·다스리는 법·자주 묻는 질문)을 읽는 구간에서만 올라온다.
+     시작·문항·결과·완료 카드 가운데 하나라도 화면에 보이면 내린다. 앱 안 안내 창이 떠 있어도 내린다 */
+  sync() {
+    if (this.off || this.pc || !this.overlay || !this.started) return;
+    const modal = document.body.classList.contains('ia-lock');
+    const ae = document.activeElement;
+    const typing = !!(ae && ae.closest && ae.closest('#main') &&
+      (/^(SELECT|TEXTAREA)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && !/^(checkbox|radio|button|file|range|color)$/.test(ae.type))));
+    const working = WORK_CARDS.some(id => this.onScreen($(id)));
+    const show = !this.closed && !modal && !typing && !working && window.scrollY > 320;
+    const was = document.body.classList.contains('anch');
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    $('anchor').classList.toggle('on', show);
+    document.body.classList.toggle('anch', show);
+    /* 이미 맨 아래였으면 늘어난 여백만큼 다시 내려 마지막 줄이 바에 가리지 않게 */
+    if (show && !was && atBottom) window.scrollTo(0, document.documentElement.scrollHeight);
+    if (show) this.show($('ad-anchor'), 'anchor');
+  },
+  /* 결과 그림을 저장하면 완료 카드를 펼치고 그쪽을 보여 준다 — 창으로 덮지 않는다 */
+  done(msg, steps) {
+    $('doneMsg').textContent = msg;
+    $('doneSteps').innerHTML = (steps || []).map(x => '<li>' + x + '</li>').join('');
+    $('doneCard').classList.remove('hide');
+    if (this.popup && !this.off) this.show($('ad-done'), 'done');
+    clearTimeout(this.goT);
+    this.goT = setTimeout(() => { $('doneCard').scrollIntoView({ behavior: 'smooth', block: 'center' }); this.sync(); }, 250);
+  },
+  hideDone() { $('doneCard').classList.add('hide'); this.sync(); }
+};
+/* 오버형을 내려 두는 카드 — 시작·문항·결과·관계 점검·친구 결과·저장 완료. 답을 고르거나 결과를 보는 동안에는 광고를 올리지 않는다 */
+const WORK_CARDS = ['startCard', 'qCard', 'resCard', 'friendCard', 'doneCard'];
+/* 저장 완료 카드 — 화면 코드(j05)는 DONE 으로 부른다 */
+const DONE = { show: (msg, steps) => AD.done(msg, steps), hide: () => AD.hideDone() };
+
+/* ════════════════════════════════════════════════════════════
+   시작 — 주소의 # 뒤를 보고 화면을 고른다
+     #r=60.70.40.50.21302130  친구가 보낸 결과(네 갈래 0~100 · 상황 8개 답 0~3)
+     그 밖          시작 화면
+   ════════════════════════════════════════════════════════════ */
+function goExternal() {
+  const u = externalUrl();
+  if (u) location.href = u; else { copyAddr(true); iaCopied(); }
+}
+function route() {
+  const h = location.hash || '';
+  $('toast').classList.remove('show');
+  if (/^#r=/.test(h)) {
+    const res = parseHash(h);
+    if (res) { showFriend(res); return 'friend'; }
+    showOnly('start');
+    toast('결과 링크가 잘렸거나 바뀌었어요. 테스트를 직접 해 보세요.', 5200);
+    return 'bad';
+  }
+  showOnly('start');
+  return 'start';
+}
+function init() {
+  initInApp();
+  initStart();
+  initQ();
+  initShare();
+  preloadArt();
+  initHist();
+  route();
+  window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+
+  $('iaGo').addEventListener('click', goExternal);
+  $('iaGo2').addEventListener('click', goExternal);
+  $('doneGo').addEventListener('click', goExternal);
+  $('iaStay').addEventListener('click', () => lockInApp(false));
+  $('iaX').addEventListener('click', () => { document.body.classList.remove('inapp'); try { sessionStorage.setItem('anger_test.iahide', '1'); } catch (e) { /* 무시 */ } });
+
+  const adSync = () => AD.sync();
+  window.addEventListener('scroll', adSync, { passive: true });
+  window.addEventListener('resize', adSync);
+  document.addEventListener('focusin', adSync);
+  document.addEventListener('focusout', () => setTimeout(adSync, 60));
+  $('anchorX').addEventListener('click', () => { AD.closed = true; AD.sync(); });
+  if (IA.on) $('doneInapp').classList.remove('hide');
+  AD.init();
+}
+window.addEventListener('error', e => { (window.__errs = window.__errs || []).push(String(e.message)); });
+init();
+</script>
+</body>
+</html>
